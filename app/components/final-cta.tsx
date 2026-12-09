@@ -33,7 +33,7 @@ export function FinalCta() {
                 <path d="M16 15 L 11 26 M16 15 L 21 27" />
               </svg>
             </span>
-            <ButtonLink href={APP_URLS.signUp}>{finalCta.primary}</ButtonLink>
+            <ButtonLink href={APP_URLS.builder}>{finalCta.primary}</ButtonLink>
             <p className="reassure">{finalCta.reassurance}</p>
           </div>
         </div>

@@ -55,7 +55,7 @@ export function Hero() {
           </h1>
           <p className="lead">{hero.lead}</p>
           <div className="hero__actions" id="hero-cta">
-            <ButtonLink href={APP_URLS.signUp}>{hero.primary}</ButtonLink>
+            <ButtonLink href={APP_URLS.builder}>{hero.primary}</ButtonLink>
             <a href="#how-it-works" className="text-link">
               {hero.secondary}
             </a>

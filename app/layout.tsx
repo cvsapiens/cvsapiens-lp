@@ -1,7 +1,11 @@
 import type { Metadata, Viewport } from "next";
 import localFont from "next/font/local";
+import Script from "next/script";
+import { Analytics } from "@vercel/analytics/next";
 import { content } from "./content/en";
 import "./globals.css";
+
+const GOOGLE_TAG_ID = process.env.NEXT_PUBLIC_GOOGLE_TAG_ID?.trim() || undefined;
 
 const sans = localFont({
   src: [
@@ -76,7 +80,24 @@ export default function RootLayout({
 }>) {
   return (
     <html lang="en" className={`${sans.variable} ${slab.variable}`}>
-      <body>{children}</body>
+      <body>
+        {children}
+        <Analytics />
+        {GOOGLE_TAG_ID ? (
+          <>
+            <Script
+              src={`https://www.googletagmanager.com/gtm.js?id=${GOOGLE_TAG_ID}`}
+              strategy="afterInteractive"
+            />
+            <Script id="google-tag-init" strategy="afterInteractive">
+              {`window.dataLayer = window.dataLayer || [];
+function gtag(){window.dataLayer.push(arguments);}
+window.gtag = gtag;
+gtag('js', new Date());`}
+            </Script>
+          </>
+        ) : null}
+      </body>
     </html>
   );
 }

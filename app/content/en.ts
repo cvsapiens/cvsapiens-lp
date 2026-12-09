@@ -5,6 +5,7 @@
 // Keep them in step when the app changes. Words in [brackets] are marked on the page.
 
 export const APP_URLS = {
+  builder: "https://app.cvsapiens.com/builder",
   signUp: "https://app.cvsapiens.com/auth/signup",
   logIn: "https://app.cvsapiens.com/auth/signin",
   terms: "https://app.cvsapiens.com/terms",
@@ -304,7 +305,7 @@ export const content = {
       "All 22 professionally designed templates",
       "Colours, fonts and spacing to make it yours",
       "Resume and cover letter editors",
-      "Download as TXT",
+      "Download as PDF or TXT",
     ],
     premiumTitle: "Every paid plan, the pass included",
     premiumIncludes: [
@@ -313,10 +314,10 @@ export const content = {
       "Interview prep with practice feedback",
       "Import the resume you already have (PDF)",
       "Unlimited resumes and cover letters",
-      "PDF, Word and application packet downloads",
+      "Word (DOCX) and application packet downloads",
       "Up to 40 AI actions a day",
     ],
-    note: "You create a free account first, then choose a plan inside the app. Prices in US dollars.",
+    note: "Build your resume right away — create a free account when you're ready to download your PDF or choose a paid plan. Prices in US dollars.",
   },
 
   faq: {
@@ -325,7 +326,7 @@ export const content = {
       {
         question: "Is it really free?",
         answer:
-          "Yes. The free plan lets you build one resume and one cover letter and download them as text, with no card. PDF and Word downloads, application kits and AI need a paid plan.",
+          "Yes. You can build your resume right away with no account, then create a free account — no card needed — to save it and download as PDF or TXT. Word downloads, application kits and AI need a paid plan.",
       },
       {
         question: "Does the 5-day pass renew?",

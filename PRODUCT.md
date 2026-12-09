@@ -20,7 +20,7 @@ The application kit: the job description is the unit of work. Resume, letter, pi
 
 ## Operating Context
 
-- Sign up and log in happen in the app: `https://app.cvsapiens.com/auth/signup` and `/auth/signin`.
+- Public resume builder (no account required until PDF download): `https://app.cvsapiens.com/builder`. Sign up and log in happen in the app: `https://app.cvsapiens.com/auth/signup` and `/auth/signin`.
 - People keep one base resume and create a tailored copy per application.
 - Documents export as PDF, DOCX and TXT and are sent outside the app.
 
@@ -29,11 +29,11 @@ The application kit: the job description is the unit of work. Resume, letter, pi
 Checked against `../cvsapiens` on 2026-10-30:
 
 - Plans (`src/api/modules/subscription/subscription.constants.ts`):
-  - **Free:** 1 resume, 1 cover letter, TXT export, no AI, no card.
+  - **Free:** 1 resume, 1 cover letter, PDF and TXT export, no AI, no card.
   - **5-Day Pass:** $9.90, a one-time payment in Stripe `payment` mode that does not renew.
   - **Monthly:** $24.90, renews monthly.
   - **3 Months:** $59.90, billed every 3 months, about 20% less than monthly.
-  - Every paid plan unlocks application kits, job match, tailoring suggestions, interview prep, PDF import, unlimited documents, and PDF/DOCX/packet export. AI use is capped at 40 actions a day.
+  - Every paid plan unlocks application kits, job match, tailoring suggestions, interview prep, PDF import, unlimited documents, and Word (DOCX)/packet export. AI use is capped at 40 actions a day.
 - Subscriptions renew until cancelled; access lasts to the end of the period. Fees are generally non-refundable (terms). No money-back guarantee exists.
 - **Job match** reports "{found} of {total} required shown". Each requirement shows as Found, Found as "term", Found as a synonym, or Not found as written. It also lists keywords that are in the posting but not the resume.
 - 22 resume templates. Each is rendered to PDF in CI and read back like a parser: every word must come out, and the file must stay under 2.5 MB.

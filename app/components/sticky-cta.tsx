@@ -31,7 +31,7 @@ export function StickyCta() {
   return (
     <div className="sticky-cta" data-visible={visible ? "" : undefined} inert={!visible}>
       <p>{stickyCta.text}</p>
-      <ButtonLink href={APP_URLS.signUp} size="sm">
+      <ButtonLink href={APP_URLS.builder} size="sm">
         {stickyCta.action}
       </ButtonLink>
     </div>

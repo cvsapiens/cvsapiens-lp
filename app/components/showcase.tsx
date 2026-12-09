@@ -58,7 +58,7 @@ export function Showcase() {
             ))}
           </ul>
           <div className="showcase__actions">
-            <ButtonLink href={APP_URLS.signUp}>{showcase.primary}</ButtonLink>
+            <ButtonLink href={APP_URLS.builder}>{showcase.primary}</ButtonLink>
             <a className="text-link" href={showcase.pdf} download>
               {showcase.sample}
             </a>

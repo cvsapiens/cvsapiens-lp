@@ -49,7 +49,7 @@ export function Pricing() {
               </p>
               <p className="plan__summary">{free.summary}</p>
             </div>
-            <ButtonLink href={APP_URLS.signUp} variant="secondary" className="plan__cta">
+            <ButtonLink href={APP_URLS.builder} variant="secondary" className="plan__cta">
               {free.cta}
             </ButtonLink>
             <p className="plan__terms">{free.terms}</p>
