@@ -3,7 +3,7 @@ import { APP_URLS, content } from "../content/en";
 import { Thread, type ThreadStop } from "./thread";
 import { ButtonLink, CheckIcon, Clip, cn } from "./ui";
 
-const { pricing } = content;
+const { pricing, trust } = content;
 
 // Down the right margin, across above the plans to the pass, then behind the panel to the next gap.
 const THREAD: ThreadStop[] = [
@@ -36,6 +36,17 @@ export function Pricing() {
             className="pricing__art"
           />
         </div>
+
+        <ul className="trust-strip" aria-label="Our commitments">
+          {trust.map((item) => (
+            <li key={item.title} className="trust-strip__item">
+              <CheckIcon />
+              <div>
+                <strong>{item.title}.</strong> {item.body}
+              </div>
+            </li>
+          ))}
+        </ul>
 
         <div className="plans">
           {/* Each plan is top, button, terms (and Free's list): rows the plans share on wide screens,

@@ -6,7 +6,7 @@ import { ButtonLink } from "./ui";
 
 const { stickyCta } = content;
 
-/** A Start free bar on phones, shown once the hero's button has scrolled away and hidden at the closing call. */
+/** A Create resume bar on phones, shown once the hero's button has scrolled away and hidden at the closing call. */
 export function StickyCta() {
   const [heroGone, setHeroGone] = useState(false);
   const [finalShown, setFinalShown] = useState(false);

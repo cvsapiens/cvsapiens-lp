@@ -4,10 +4,12 @@ import { SuggestionDemo } from "./suggestion-demo";
 import { Thread, type ThreadStop } from "./thread";
 
 const { howItWorks, showcase } = content;
+const primaryTemplate = showcase.templates[0];
 
-// In from above the third step, along the row of step pins like a line, out down the left margin.
+// Enters from Hero on the right margin, threads the three numbered step pins, and exits left into Showcase.
 const THREAD: ThreadStop[] = [
-  { x: 0.75, y: 0 },
+  { x: 1.035, y: 0 },
+  { x: 1.035, level: "step-3", dy: -28 },
   { pin: "step-3" },
   { pin: "step-2" },
   { pin: "step-1" },
@@ -24,7 +26,6 @@ function PasteMock() {
         <p className="paste__text">{paste.text}</p>
       </div>
       <p className="paste__meta">{paste.counts}</p>
-      <p className="paste__hint">{paste.hint}</p>
     </div>
   );
 }
@@ -37,10 +38,10 @@ function DownloadMock() {
       <p className="doc__kind">{download.label}</p>
       <div className="download__file">
         <Image
-          src={showcase.image.src}
+          src={primaryTemplate.src}
           alt=""
-          width={showcase.image.width}
-          height={showcase.image.height}
+          width={primaryTemplate.width}
+          height={primaryTemplate.height}
           sizes="4.5rem"
           className="download__thumb"
         />
@@ -54,7 +55,6 @@ function DownloadMock() {
           <span key={format}>{format}</span>
         ))}
       </p>
-      <p className="paste__hint">{download.hint}</p>
     </div>
   );
 }
@@ -63,7 +63,7 @@ const VISUALS = [<PasteMock key="paste" />, <SuggestionDemo key="suggest" />, <D
 
 export function HowItWorks() {
   return (
-    <section id="how-it-works" className="band" aria-labelledby="how-title">
+    <section id="how-it-works" className="band band--deep" aria-labelledby="how-title">
       <div className="container lane">
         <Thread stops={THREAD} />
         <div className="section-head">

@@ -32,7 +32,7 @@ export function SiteNav() {
           <a href={APP_URLS.logIn}>{nav.logIn}</a>
         </nav>
         <ButtonLink href={APP_URLS.builder} size="sm" className="site-nav__cta">
-          {nav.startFree}
+          {nav.createResume}
         </ButtonLink>
         <button
           type="button"
