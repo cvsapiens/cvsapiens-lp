@@ -58,10 +58,12 @@ export const content = {
   demo: {
     label:
       "Product demo, 40 seconds: a job posting is pasted into CV Sapiens and becomes a tailored resume, a cover letter, a card on the board and interview prep",
-    watch: "Watch with sound",
+    watch: "Watch demo",
     length: "0:40",
     pause: "Pause the demo",
     play: "Play the demo",
+    mute: "Mute",
+    unmute: "Unmute",
     captions: "English",
   },
 

@@ -760,6 +760,53 @@ mark {
   width: 100%;
   height: 100%;
   object-fit: cover;
+  cursor: pointer;
+}
+
+/* Hide iOS Safari's default center play button so our Play button is the only one shown. */
+.demo__video::-webkit-media-controls-start-playback-button {
+  display: none !important;
+  -webkit-appearance: none;
+}
+
+.demo__play-overlay {
+  position: absolute;
+  inset: 0;
+  display: grid;
+  place-items: center;
+  padding: 1rem;
+  border: 0;
+  background: rgb(30 30 30 / 0.14);
+  cursor: pointer;
+  transition: background-color 180ms ease-out;
+}
+
+.demo__play-overlay:hover {
+  background: rgb(30 30 30 / 0.22);
+}
+
+.demo__play-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.625rem;
+  min-height: 3rem;
+  padding: 0 1.25rem 0 1.125rem;
+  border: 1.5px solid rgb(255 255 255 / 0.2);
+  border-radius: 999px;
+  background: var(--ink);
+  color: var(--surface);
+  font-family: var(--font-body);
+  font-size: 0.9375rem;
+  font-weight: 600;
+  box-shadow: 0 14px 30px -10px rgb(30 30 30 / 0.55);
+  transition:
+    background-color 150ms ease-out,
+    transform 250ms var(--ease-out-expo);
+}
+
+.demo__play-overlay:hover .demo__play-pill {
+  background: color-mix(in oklab, var(--ink) 86%, white);
+  transform: scale(1.03);
 }
 
 /* Where the thread from the posting meets the film's left edge. */
@@ -853,11 +900,14 @@ mark {
 
 @media (prefers-reduced-motion: reduce) {
   .demo__sound,
-  .demo__toggle {
+  .demo__toggle,
+  .demo__play-overlay,
+  .demo__play-pill {
     transition: none;
   }
 
-  .demo__sound:hover {
+  .demo__sound:hover,
+  .demo__play-overlay:hover .demo__play-pill {
     transform: none;
   }
 }
