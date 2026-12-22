@@ -219,7 +219,7 @@ export const content: Content = {
   trust: [
     {
       title: "Tú sigues siendo el autor",
-      body: "Las sugerencias salen solo de tu currículum. No se inventa nada.",
+      body: "Cada sugerencia parte de tu propio currículum, y nada cambia hasta que lo apruebes.",
     },
     {
       title: "Sin renovaciones sorpresa",
@@ -312,9 +312,9 @@ export const content: Content = {
           "No. Es un pago único de $9.90 USD y termina después de cinco días. Los planes Mensual y de 3 meses se pueden cancelar en cualquier momento desde tu cuenta.",
       },
       {
-        question: "¿La IA inventará experiencia?",
+        question: "¿Puedo elegir qué sugerencias de adaptación conservar?",
         answer:
-          "No. Cada cambio sugerido se comprueba con lo que ya dice tu currículum, y nada cambia a menos que hagas clic en Mantener.",
+          "Sí. Cada cambio sugerido parte de lo que ya dice tu currículum, y nada cambia a menos que hagas clic en Mantener.",
       },
       {
         question: "¿Mi currículum pasará un ATS?",

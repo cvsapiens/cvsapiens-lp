@@ -183,7 +183,7 @@ export const JOB_MATCH_COPY: Record<Locale, JobMatchCopy> = {
       emptyFilter: "No requirements match this filter.",
       missingBoxTitle: "Missing as written",
       missingBoxSubtitle:
-        "Only add terms that reflect work you actually did. Copy this checklist to review while editing.",
+        "Copy this checklist to review which relevant terms deserve clearer phrasing while editing.",
       allCoveredTitle: "Every detected requirement is shown",
       allCoveredBody:
         "Your resume mentions every detected requirement either directly or via a recognised synonym.",
@@ -199,8 +199,8 @@ export const JOB_MATCH_COPY: Record<Locale, JobMatchCopy> = {
     },
     cta: {
       eyebrow: "Keep editing in CV Sapiens",
-      title: "Want CV Sapiens to suggest honest edits for the missing requirements — without inventing experience?",
-      body: "Paste this job into CV Sapiens to get tailored bullet suggestions checked against what your resume already says. Nothing changes until you click Keep, and all 22 ATS-tested templates export free as PDF.",
+      title: "Want CV Sapiens to suggest tailored edits for the missing requirements?",
+      body: "Paste this job into CV Sapiens to get tailored bullet suggestions based on your resume. Nothing changes until you click Keep, and all 22 ATS-tested templates export free as PDF.",
       primaryButton: "Create your resume free",
       secondaryNote: "No account needed to build · 22 templates · Free PDF download",
       crossLinksTitle: "Explore more free resources",
@@ -209,16 +209,16 @@ export const JOB_MATCH_COPY: Record<Locale, JobMatchCopy> = {
       blogLink: "Read resume & ATS guides",
     },
     explainer: {
-      title: "How our deterministic matcher works — no AI guesswork",
-      lead: "Most online “ATS checkers” invent an arbitrary percentage using hidden prompts. CV Sapiens counts real words with transparent rules.",
+      title: "How our deterministic matcher works",
+      lead: "Instead of an opaque 0–100% score, CV Sapiens counts real words and synonyms with transparent rules.",
       cards: [
         {
           title: "Whole words and real synonyms",
           body: "Matches respect token boundaries so “Java” never counts inside “JavaScript” and “SQL” never counts inside “NoSQL”. Recognised equivalents and implications — like PostgreSQL for SQL or k8s for Kubernetes — are labelled transparently as “Found as”.",
         },
         {
-          title: "Transparent counts, never fake scores",
-          body: "Hiring software does not run on a universal 0–100% score. Seeing “6 of 8 required shown” plus the exact missing wording tells you what to review in seconds without invented math.",
+          title: "Transparent counts, not arbitrary percentages",
+          body: "Hiring software does not run on a universal 0–100% score. Seeing “6 of 8 required shown” plus the exact missing wording tells you what to review in seconds.",
         },
         {
           title: "Zero uploads, zero server calls",
@@ -226,7 +226,7 @@ export const JOB_MATCH_COPY: Record<Locale, JobMatchCopy> = {
         },
       ],
       disclaimer:
-        "No tool can guarantee interviews, job offers, or ATS acceptance. Use this report to spot honest wording gaps you can back up with real experience.",
+        "No tool can guarantee interviews, job offers, or ATS acceptance. Use this report to spot wording gaps and align your resume clearly to the role.",
     },
     faq: {
       title: "Common questions",
@@ -249,7 +249,7 @@ export const JOB_MATCH_COPY: Record<Locale, JobMatchCopy> = {
         {
           question: "Will matching every keyword guarantee my resume passes an ATS?",
           answer:
-            "No tool can guarantee ATS acceptance or interviews. Keyword alignment helps recruiters and search filters find relevant experience faster, alongside clean PDF text extractability and clear impact bullets. Never stuff keywords or add skills you do not have.",
+            "No tool can guarantee ATS acceptance or interviews. Keyword alignment helps recruiters and search filters find relevant experience faster, alongside clean PDF text extractability and clear impact bullets.",
         },
         {
           question: "What does the full CV Sapiens app add on top of this free tool?",
@@ -284,7 +284,7 @@ export const JOB_MATCH_COPY: Record<Locale, JobMatchCopy> = {
       lead: "Cole a descrição da vaga e o texto do seu currículo para ver quais requisitos aparecem exatamente como escritos, quais batem por sinônimo e quais faltam — contado de forma determinística no seu navegador.",
       trustPills: [
         "Roda localmente no navegador",
-        "Contagem real, sem porcentagem inventada",
+        "Contagem transparente, sem porcentagens arbitrárias",
         "Sem cadastro e sem envio do arquivo",
       ],
     },
@@ -346,7 +346,7 @@ export const JOB_MATCH_COPY: Record<Locale, JobMatchCopy> = {
       emptyFilter: "Nenhum requisito corresponde a este filtro.",
       missingBoxTitle: "Não encontrados como escritos",
       missingBoxSubtitle:
-        "Inclua apenas termos que correspondam à sua experiência real. Copie a lista para revisar enquanto edita.",
+        "Copie a lista para revisar quais termos relevantes vale deixar mais claros durante a edição.",
       allCoveredTitle: "Todos os requisitos identificados aparecem no currículo",
       allCoveredBody:
         "Seu currículo cobre cada requisito identificado de forma direta ou por meio de um sinônimo reconhecido.",
@@ -362,8 +362,8 @@ export const JOB_MATCH_COPY: Record<Locale, JobMatchCopy> = {
     },
     cta: {
       eyebrow: "Continue editando no CV Sapiens",
-      title: "Quer que o CV Sapiens sugira ajustes honestos para os requisitos que faltam — sem inventar experiência?",
-      body: "Cole essa vaga no CV Sapiens para receber sugestões conferidas contra o que seu currículo já diz. Nada muda até você aceitar, e todos os 22 modelos testados para leitura por ATS têm download gratuito em PDF.",
+      title: "Quer que o CV Sapiens sugira ajustes sob medida para os requisitos que faltam?",
+      body: "Cole essa vaga no CV Sapiens para receber sugestões baseadas no que seu currículo já diz. Nada muda até você aceitar, e todos os 22 modelos testados para leitura por ATS têm download gratuito em PDF.",
       primaryButton: "Criar currículo grátis",
       secondaryNote: "Sem conta para começar · 22 modelos · Download em PDF grátis",
       crossLinksTitle: "Explore outros recursos gratuitos",
@@ -372,15 +372,15 @@ export const JOB_MATCH_COPY: Record<Locale, JobMatchCopy> = {
       blogLink: "Ler guias sobre currículo e ATS",
     },
     explainer: {
-      title: "Como funciona nossa análise determinística — sem chute de IA",
-      lead: "A maioria dos “verificadores de ATS” inventa uma nota de 0 a 100 com IA. O CV Sapiens conta termos reais com regras transparentes.",
+      title: "Como funciona nossa análise determinística",
+      lead: "Em vez de uma nota opaca de 0 a 100, o CV Sapiens conta termos reais e sinônimos com regras transparentes.",
       cards: [
         {
           title: "Palavras inteiras e sinônimos reais",
           body: "A busca respeita fronteiras de palavra: “Java” não conta dentro de “JavaScript” e “SQL” não conta em “NoSQL”. Equivalências claras — como PostgreSQL para SQL, k8s para Kubernetes ou English para Inglês — aparecem como “Encontrado como”.",
         },
         {
-          title: "Contagem transparente, nunca porcentagem inventada",
+          title: "Contagem transparente, não porcentagens arbitrárias",
           body: "Sistemas de recrutamento não usam uma nota única universal. Ver “6 de 8 obrigatórios encontrados” junto com os termos exatos que faltam ajuda você a decidir o que ajustar em segundos.",
         },
         {
@@ -389,7 +389,7 @@ export const JOB_MATCH_COPY: Record<Locale, JobMatchCopy> = {
         },
       ],
       disclaimer:
-        "Nenhuma ferramenta pode garantir entrevistas, propostas ou aprovação em ATS. Use o relatório para identificar lacunas reais de vocabulário que você pode sustentar na entrevista.",
+        "Nenhuma ferramenta pode garantir entrevistas, propostas ou aprovação em ATS. Use o relatório para identificar lacunas de vocabulário e deixar seu currículo mais claro para a vaga.",
     },
     faq: {
       title: "Perguntas frequentes",
@@ -412,7 +412,7 @@ export const JOB_MATCH_COPY: Record<Locale, JobMatchCopy> = {
         {
           question: "Incluir todas as palavras-chave garante que meu currículo passe no ATS?",
           answer:
-            "Nenhuma ferramenta pode garantir aprovação em ATS ou entrevistas. Usar o vocabulário correto ajuda recrutadores e filtros a encontrarem sua experiência com mais facilidade, junto com um PDF legível e resultados concretos. Nunca repita palavras artificialmente nem adicione habilidades que você não domina.",
+            "Nenhuma ferramenta pode garantir aprovação em ATS ou entrevistas. Usar o vocabulário correto ajuda recrutadores e filtros a encontrarem sua experiência com mais facilidade, junto com um PDF legível e resultados concretos.",
         },
         {
           question: "O que o aplicativo CV Sapiens oferece além desta ferramenta gratuita?",
@@ -427,7 +427,7 @@ export const JOB_MATCH_COPY: Record<Locale, JobMatchCopy> = {
     meta: {
       title: "Verificador de Currículum ATS y Encaje con la Oferta Gratis | CV Sapiens",
       description:
-        "Compara tu currículum con la descripción de la oferta directamente en tu navegador. Conteo transparente de requisitos exactos, sinónimos y ausentes — sin nota inventada de IA, sin subir archivos ni registro.",
+        "Compara tu currículum con la descripción de la oferta directamente en tu navegador. Conteo transparente de requisitos exactos, sinónimos y ausentes — sin porcentajes arbitrarios, sin subir archivos ni registro.",
       keywords: [
         "verificador de curriculum ats gratis",
         "comprobar curriculum ats",
@@ -447,7 +447,7 @@ export const JOB_MATCH_COPY: Record<Locale, JobMatchCopy> = {
       lead: "Pega la descripción de la oferta y el texto de tu currículum para ver qué requisitos aparecen tal cual, cuáles coinciden por sinónimo y cuáles faltan — contado de forma determinista en tu navegador.",
       trustPills: [
         "Funciona localmente en tu navegador",
-        "Conteos reales, sin porcentajes inventados",
+        "Conteos transparentes, sin porcentajes arbitrarios",
         "Sin cuenta ni subida de archivos",
       ],
     },
@@ -509,7 +509,7 @@ export const JOB_MATCH_COPY: Record<Locale, JobMatchCopy> = {
       emptyFilter: "Ningún requisito coincide con este filtro.",
       missingBoxTitle: "No encontrados tal cual",
       missingBoxSubtitle:
-        "Añade solo términos que correspondan a experiencia real. Copia la lista para revisarla mientras editas.",
+        "Copia la lista para revisar qué términos relevantes conviene redactar con más claridad mientras editas.",
       allCoveredTitle: "Todos los requisitos detectados aparecen en el currículum",
       allCoveredBody:
         "Tu currículum muestra cada requisito detectado de forma directa o mediante un sinónimo reconocido.",
@@ -525,8 +525,8 @@ export const JOB_MATCH_COPY: Record<Locale, JobMatchCopy> = {
     },
     cta: {
       eyebrow: "Sigue editando en CV Sapiens",
-      title: "¿Quieres que CV Sapiens te sugiera ajustes honestos para los requisitos que faltan — sin inventar experiencia?",
-      body: "Pega esta oferta en CV Sapiens para recibir sugerencias contrastadas con lo que tu currículum ya dice. Nada cambia hasta que tú lo aceptes, y las 22 plantillas probadas para lectura por ATS se descargan gratis en PDF.",
+      title: "¿Quieres que CV Sapiens te sugiera ajustes a medida para los requisitos que faltan?",
+      body: "Pega esta oferta en CV Sapiens para recibir sugerencias basadas en lo que tu currículum ya dice. Nada cambia hasta que tú lo aceptes, y las 22 plantillas probadas para lectura por ATS se descargan gratis en PDF.",
       primaryButton: "Crear currículum gratis",
       secondaryNote: "Sin cuenta para empezar · 22 plantillas · Descarga PDF gratis",
       crossLinksTitle: "Explora más recursos gratuitos",
@@ -535,15 +535,15 @@ export const JOB_MATCH_COPY: Record<Locale, JobMatchCopy> = {
       blogLink: "Leer guías de currículum y ATS",
     },
     explainer: {
-      title: "Cómo funciona nuestro motor determinista — sin suposiciones de IA",
-      lead: "La mayoría de los “verificadores ATS” inventan un porcentaje oculto con IA. CV Sapiens cuenta palabras reales con reglas transparentes.",
+      title: "Cómo funciona nuestro motor determinista",
+      lead: "En lugar de un porcentaje opaco del 0 al 100 %, CV Sapiens cuenta palabras reales y sinónimos con reglas transparentes.",
       cards: [
         {
           title: "Palabras completas y sinónimos reales",
           body: "El motor respeta límites de palabra: “Java” nunca cuenta dentro de “JavaScript” ni “SQL” dentro de “NoSQL”. Las equivalencias claras — como PostgreSQL para SQL, k8s para Kubernetes o English para Inglés — se muestran como “Encontrado como”.",
         },
         {
-          title: "Conteos transparentes, nunca notas inventadas",
+          title: "Conteos transparentes, no porcentajes arbitrarios",
           body: "El software de selección no funciona con un porcentaje universal del 0 al 100 %. Ver “6 de 8 obligatorios presentes” junto con las palabras que faltan te indica qué revisar en segundos.",
         },
         {
@@ -552,7 +552,7 @@ export const JOB_MATCH_COPY: Record<Locale, JobMatchCopy> = {
         },
       ],
       disclaimer:
-        "Ninguna herramienta puede garantizar entrevistas, ofertas ni aceptación en un ATS. Usa este informe para detectar huecos reales de vocabulario que puedas defender con tu experiencia.",
+        "Ninguna herramienta puede garantizar entrevistas, ofertas ni aceptación en un ATS. Usa este informe para detectar huecos de vocabulario y alinear tu currículum con el puesto.",
     },
     faq: {
       title: "Preguntas frecuentes",
@@ -575,7 +575,7 @@ export const JOB_MATCH_COPY: Record<Locale, JobMatchCopy> = {
         {
           question: "¿Coincidir en todas las palabras clave garantiza pasar un ATS?",
           answer:
-            "Ninguna herramienta puede garantizar pasar un ATS ni conseguir entrevistas. Alinear el vocabulario ayuda a que reclutadores y filtros encuentren tu experiencia antes, junto con un PDF legible y logros concretos. Nunca repitas palabras artificialmente ni incluyas habilidades que no tienes.",
+            "Ninguna herramienta puede garantizar pasar un ATS ni conseguir entrevistas. Alinear el vocabulario ayuda a que reclutadores y filtros encuentren tu experiencia antes, junto con un PDF legible y logros concretos.",
         },
         {
           question: "¿Qué añade la aplicación completa de CV Sapiens a esta herramienta gratuita?",

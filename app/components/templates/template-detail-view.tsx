@@ -175,12 +175,6 @@ export function TemplateDetailView({
                 <a href={BUILDER_URL} className="button button--primary">
                   {copy.detailPrimaryCta(template.name)}
                 </a>
-                <Link
-                  href={jobMatchPath(locale)}
-                  className="button button--secondary"
-                >
-                  {copy.secondaryJobMatchCta}
-                </Link>
               </div>
               <p className={styles.reassureNote}>{copy.builderReassure}</p>
 

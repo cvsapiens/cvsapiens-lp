@@ -219,7 +219,7 @@ export const content: Content = {
   trust: [
     {
       title: "Você continua no controle",
-      body: "As sugestões saem apenas do seu currículo. Nada é inventado.",
+      body: "Cada sugestão parte do seu próprio currículo, e nada muda sem a sua aprovação.",
     },
     {
       title: "Sem renovação surpresa",
@@ -312,9 +312,9 @@ export const content: Content = {
           "Não. É um pagamento único de $9.90 USD e termina depois de cinco dias. Os planos Mensal e de 3 meses podem ser cancelados quando você quiser pela sua conta.",
       },
       {
-        question: "A IA inventa experiências que eu não tive?",
+        question: "Posso escolher quais sugestões de adaptação manter?",
         answer:
-          "Não. Cada alteração sugerida é verificada contra o que já está no seu currículo, e nada muda a menos que você clique em Manter.",
+          "Sim. Cada alteração sugerida parte do que já está no seu currículo, e nada muda a menos que você clique em Manter.",
       },
       {
         question: "Meu currículo vai passar no ATS?",

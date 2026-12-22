@@ -7,8 +7,6 @@ import {
   BLOG_CATEGORIES,
   BLOG_UI_COPY,
   formatBlogDate,
-  getExampleMeta,
-  getTemplateMeta,
   type BlogArticlePreview,
   type BlogCategoryId,
 } from "../../lib/blog";
@@ -176,13 +174,6 @@ export function BlogHub({ locale, articles }: BlogHubProps) {
                 </div>
 
                 <div className={styles.featuredFooter}>
-                  <div className={styles.pillList}>
-                    {featuredArticle.relatedTemplateIds.slice(0, 3).map((tplId) => (
-                      <span key={tplId} className={styles.metaPill}>
-                        {getTemplateMeta(tplId).name}
-                      </span>
-                    ))}
-                  </div>
                   <Link
                     href={blogPath(locale, featuredArticle.slug)}
                     className={styles.inlineLink}
@@ -247,19 +238,6 @@ export function BlogHub({ locale, articles }: BlogHubProps) {
                   </h2>
 
                   <p className={styles.cardExcerpt}>{article.excerpt}</p>
-
-                  <div className={styles.pillList}>
-                    {article.relatedExampleIds.slice(0, 2).map((exampleId) => (
-                      <span key={exampleId} className={styles.metaPill}>
-                        {getExampleMeta(exampleId).labels[locale]}
-                      </span>
-                    ))}
-                    {article.relatedTemplateIds.slice(0, 2).map((tplId) => (
-                      <span key={tplId} className={styles.metaPill}>
-                        {getTemplateMeta(tplId).name}
-                      </span>
-                    ))}
-                  </div>
 
                   <div className={styles.cardFooter}>
                     <span className={styles.hubCountNote}>

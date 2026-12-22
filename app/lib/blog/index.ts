@@ -11,7 +11,7 @@ import { customerServiceSuccessArticle } from "./articles/customer-service-succe
 import { latamEnglishRemoteArticle } from "./articles/latam-english-remote";
 import { registeredNurseArticle } from "./articles/registered-nurse";
 import { softwareEngineerArticle } from "./articles/software-engineer";
-import { tailorWithoutLyingArticle } from "./articles/tailor-without-lying";
+import { tailorToJobDescriptionArticle } from "./articles/tailor-to-job-description";
 import type {
   BlogArticle,
   BlogArticleId,
@@ -29,7 +29,7 @@ export const BLOG_CATEGORIES: readonly BlogCategoryId[] = [
 
 export const BLOG_ARTICLE_RECORDS: readonly BlogArticleRecord[] = [
   atsCanvaArticle,
-  tailorWithoutLyingArticle,
+  tailorToJobDescriptionArticle,
   latamEnglishRemoteArticle,
   softwareEngineerArticle,
   customerServiceSuccessArticle,

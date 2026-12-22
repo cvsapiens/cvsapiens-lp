@@ -85,7 +85,7 @@ export const customerServiceSuccessArticle: BlogArticleRecord = {
                 [
                   "Bridge from support to CS",
                   "Highlight proactive account saves, onboarding calls, QA coaching and feedback shared with product",
-                  "Keep your real support title; foreground proactive outcomes rather than inventing a CSM title",
+                  "Keep your current support title and foreground proactive customer outcomes",
                 ],
               ],
             },
@@ -124,7 +124,7 @@ export const customerServiceSuccessArticle: BlogArticleRecord = {
               type: "callout",
               tone: "info",
               title: "What if you do not have exact percentages?",
-              text: "Never guess a percentage to make a bullet look impressive. Use verifiable scope instead—number of channels covered, team size coached, types of billing escalations resolved or cadence of customer training webinars.",
+              text: "Focus on verifiable scope instead—number of channels covered, team size coached, types of billing escalations resolved or cadence of customer training webinars.",
             },
           ],
         },
@@ -225,7 +225,7 @@ export const customerServiceSuccessArticle: BlogArticleRecord = {
       ],
       faq: [
         {
-          question: "How do I tailor a customer service resume for a customer success manager role honestly?",
+          question: "How do I tailor a customer service resume for a customer success manager role?",
           answer:
             "Keep your real job titles intact and promote bullets that show proactive customer work: onboarding walkthroughs, de-escalation saves, training webinars, help-center guides and feedback passed to product teams.",
         },
@@ -308,7 +308,7 @@ export const customerServiceSuccessArticle: BlogArticleRecord = {
                 [
                   "Transição de suporte para CS",
                   "Destaque retenção em escalonamentos, onboarding guiado, treinamento de colegas e feedback para produto",
-                  "Mantenha seu cargo real de suporte e dê destaque às entregas preventivas sem inventar título de CSM",
+                  "Mantenha seu cargo atual de suporte e dê destaque às entregas preventivas",
                 ],
               ],
             },
@@ -347,7 +347,7 @@ export const customerServiceSuccessArticle: BlogArticleRecord = {
               type: "callout",
               tone: "info",
               title: "E se você não tiver porcentagens exatas?",
-              text: "Nunca chute uma porcentagem para parecer mais forte. Informe o escopo verificável: canais atendidos, tipos de escalonamento resolvidos, quantidade de novos atendentes treinados ou frequência de reuniões com clientes.",
+              text: "Destaque o escopo concreto do trabalho: canais atendidos, tipos de escalonamento resolvidos, quantidade de novos atendentes treinados ou frequência de reuniões com clientes.",
             },
           ],
         },
@@ -448,7 +448,7 @@ export const customerServiceSuccessArticle: BlogArticleRecord = {
       ],
       faq: [
         {
-          question: "Como adaptar um currículo de atendimento para migrar para customer success sem mentir?",
+          question: "Como adaptar um currículo de atendimento para migrar para customer success?",
           answer:
             "Preserve seus cargos reais e suba nos tópicos as entregas mais próximas de CS: sessões de onboarding, reversão de cancelamentos, criação de materiais de autoatendimento, treinamentos de clientes e repasse estruturado de feedback ao time de produto.",
         },
@@ -531,7 +531,7 @@ export const customerServiceSuccessArticle: BlogArticleRecord = {
                 [
                   "Paso de soporte a CS",
                   "Destaca cuentas retenidas tras incidencias, sesiones de bienvenida, formación a compañeros y mejoras propuestas a producto",
-                  "Conserva tu puesto real de soporte y prioriza logros proactivos en lugar de inventar un título de CSM",
+                  "Conserva tu puesto actual de soporte y prioriza logros proactivos",
                 ],
               ],
             },
@@ -570,7 +570,7 @@ export const customerServiceSuccessArticle: BlogArticleRecord = {
               type: "callout",
               tone: "info",
               title: "Qué hacer si no recuerdas porcentajes exactos",
-              text: "Nunca inventes porcentajes para adornar una línea. Describe alcance real y verificable: canales cubiertos, tipos de incidencias de facturación resueltas, personas nuevas formadas o frecuencia de sesiones con clientes.",
+              text: "Describe el alcance concreto de tu trabajo: canales cubiertos, tipos de incidencias de facturación resueltas, personas nuevas formadas o frecuencia de sesiones con clientes.",
             },
           ],
         },
@@ -671,7 +671,7 @@ export const customerServiceSuccessArticle: BlogArticleRecord = {
       ],
       faq: [
         {
-          question: "¿Cómo adaptar un currículum de soporte para pasar a customer success sin exagerar?",
+          question: "¿Cómo adaptar un currículum de soporte para pasar a customer success?",
           answer:
             "Mantén tus puestos reales y prioriza en tus logros las tareas proactivas: sesiones de onboarding, retención de clientes en riesgo, documentación de autoayuda, formación y mejoras compartidas con producto.",
         },

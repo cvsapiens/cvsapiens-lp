@@ -72,7 +72,7 @@ export const atsCanvaArticle: BlogArticleRecord = {
                 },
                 {
                   label: "Myth: “Every ATS gives your resume a 0–100% score.”",
-                  text: "No major ATS exposes a universal percentage score. Commercial resume scanners invent their own weighted keyword heuristics, which disagree from tool to tool and tempt job seekers into stuffing keywords. Workday HiredScore grades against basic and preferred qualifications, and Greenhouse matches against role requirements rather than a single magic number.",
+                  text: "No major ATS exposes a universal percentage score. Commercial resume scanners use their own weighted keyword heuristics, which disagree from tool to tool and tempt job seekers into stuffing keywords. Workday HiredScore grades against basic and preferred qualifications, and Greenhouse matches against role requirements rather than a single magic number.",
                 },
                 {
                   label: "Myth: “ATS parsers cannot read PDF files.”",

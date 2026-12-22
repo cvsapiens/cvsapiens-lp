@@ -233,7 +233,7 @@ export const content: Content = {
   trust: [
     {
       title: "You stay the author",
-      body: "Suggestions come only from your resume. Nothing is invented.",
+      body: "Every suggestion builds on your resume, and nothing changes until you approve it.",
     },
     {
       title: "No surprise renewals",
@@ -326,9 +326,9 @@ export const content: Content = {
           "No. It's one payment of $9.90 and ends after five days. Monthly and 3-month plans can be cancelled anytime from your account.",
       },
       {
-        question: "Will the AI invent experience?",
+        question: "Can I choose which tailoring suggestions to keep?",
         answer:
-          "No. Every suggested change is checked against what your resume already says, and nothing changes unless you click Keep.",
+          "Yes. Every suggested change builds on what your resume already says, and nothing changes unless you click Keep.",
       },
       {
         question: "Will my resume pass an ATS?",

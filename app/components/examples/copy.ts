@@ -79,7 +79,7 @@ export const EXAMPLES_COPY: Record<Locale, ExamplesCopy> = {
     detailPrimaryCta: "Build your resume free",
     detailJobMatchCta: "Test against a job posting",
     sheetFootnote:
-      "Fictional candidate sample from CV Sapiens’s built-in profession library. Always replace every detail with your own verified experience—never invent skills or numbers.",
+      "Sample profile from CV Sapiens’s profession library. Use it as a starting point and customize every detail with your own roles, tools, and results.",
     recruiterScanTitle: "What hiring managers scan first",
     keywordsTitle: "ATS keywords & role highlights",
     highlightsLabel: "Core highlights",
@@ -156,7 +156,7 @@ export const EXAMPLES_COPY: Record<Locale, ExamplesCopy> = {
     detailPrimaryCta: "Criar currículo grátis",
     detailJobMatchCta: "Testar contra uma vaga",
     sheetFootnote:
-      "Exemplo fictício da biblioteca de profissões do CV Sapiens. Substitua sempre cada informação pela sua experiência real — nunca invente cargos, ferramentas ou resultados.",
+      "Perfil de exemplo da biblioteca de profissões do CV Sapiens. Use como ponto de partida e personalize cada detalhe com seus cargos, ferramentas e resultados.",
     recruiterScanTitle: "O que recrutadores observam primeiro",
     keywordsTitle: "Palavras-chave ATS e destaques do cargo",
     highlightsLabel: "Competências principais",
@@ -233,7 +233,7 @@ export const EXAMPLES_COPY: Record<Locale, ExamplesCopy> = {
     detailPrimaryCta: "Crear currículum gratis",
     detailJobMatchCta: "Probar frente a una oferta",
     sheetFootnote:
-      "Ejemplo ficticio de la biblioteca de profesiones de CV Sapiens. Sustituye siempre cada detalle por tu experiencia real: nunca inventes habilidades ni cifras.",
+      "Perfil de ejemplo de la biblioteca de profesiones de CV Sapiens. Úsalo como punto de partida y personaliza cada detalle con tus puestos, herramientas y resultados.",
     recruiterScanTitle: "Qué revisan primero quienes seleccionan",
     keywordsTitle: "Palabras clave ATS y puntos fuertes del puesto",
     highlightsLabel: "Competencias clave",

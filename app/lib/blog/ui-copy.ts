@@ -68,11 +68,11 @@ export const BLOG_UI_COPY: Record<Locale, BlogUiCopy> = {
   en: {
     hubMetaTitle: "Resume & ATS guides | CV Sapiens blog",
     hubMetaDescription:
-      "Practical guides on ATS PDF parseability, honest resume tailoring, international remote applications and role-specific resume examples.",
+      "Practical guides on ATS PDF parseability, tailoring resumes to job descriptions, international remote applications and role-specific resume examples.",
     eyebrow: "Editorial guides",
-    hubHeading: "Practical guides on ATS parsing, honest tailoring and resumes by role",
+    hubHeading: "Practical guides on ATS parsing, tailoring and resumes by role",
     hubLead:
-      "Every guide here is grounded in how hiring software actually extracts PDFs and compares requirements—with before-and-after edits you can verify yourself, not invented ATS scores.",
+      "Every guide here is grounded in how hiring software actually extracts PDFs and compares requirements—with before-and-after edits you can verify yourself.",
     filterAriaLabel: "Filter guides by topic",
     allCategories: "All guides",
     categories: {
@@ -144,11 +144,11 @@ export const BLOG_UI_COPY: Record<Locale, BlogUiCopy> = {
   "pt-BR": {
     hubMetaTitle: "Guias de currículo e ATS | Blog CV Sapiens",
     hubMetaDescription:
-      "Guias práticos sobre leitura por ATS em PDF, como adaptar currículo à vaga sem inventar experiência, vagas internacionais em inglês e exemplos por profissão.",
+      "Guias práticos sobre leitura por ATS em PDF, como adaptar currículo à vaga, vagas internacionais em inglês e exemplos por profissão.",
     eyebrow: "Guias editoriais",
     hubHeading: "Guias práticos sobre leitura por ATS, adaptação à vaga e currículos por profissão",
     hubLead:
-      "Cada guia parte de como sistemas de recrutamento realmente extraem texto de PDFs e comparam requisitos, com exemplos de antes e depois que você pode conferir por conta própria, sem notas percentuais inventadas.",
+      "Cada guia parte de como sistemas de recrutamento realmente extraem texto de PDFs e comparam requisitos, com exemplos de antes e depois que você pode conferir por conta própria.",
     filterAriaLabel: "Filtrar guias por tema",
     allCategories: "Todos os guias",
     categories: {
@@ -193,7 +193,7 @@ export const BLOG_UI_COPY: Record<Locale, BlogUiCopy> = {
     sidebarCardEyebrow: "Ferramenta gratuita",
     sidebarCardHeading: "Compare seu currículo com uma vaga real",
     sidebarCardBody:
-      "Veja quais requisitos obrigatórios aparecem exatamente como escritos, quais batem como sinônimo e quais ainda não aparecem, sem notas percentuais inventadas.",
+      "Veja quais requisitos obrigatórios aparecem exatamente como escritos, quais batem como sinônimo e quais ainda não aparecem.",
     sidebarCardPrimaryCta: "Testar compatibilidade grátis",
     sidebarCardSecondaryCta: "Abrir editor de currículo",
     bottomCtaEyebrow: "Comece pela descrição da vaga",
@@ -220,11 +220,11 @@ export const BLOG_UI_COPY: Record<Locale, BlogUiCopy> = {
   es: {
     hubMetaTitle: "Guías de currículum y ATS | Blog CV Sapiens",
     hubMetaDescription:
-      "Guías prácticas sobre lectura por ATS en PDF, cómo adaptar el currículum a cada oferta sin inventar experiencia, puestos remotos en inglés y ejemplos por profesión.",
+      "Guías prácticas sobre lectura por ATS en PDF, cómo adaptar el currículum a cada oferta, puestos remotos en inglés y ejemplos por profesión.",
     eyebrow: "Guías editoriales",
     hubHeading: "Guías prácticas sobre lectura por ATS, adaptación a ofertas y currículums por puesto",
     hubLead:
-      "Cada guía explica cómo el software de selección extrae realmente el texto de un PDF y compara requisitos, con ediciones de antes y después comprobables y sin porcentajes inventados.",
+      "Cada guía explica cómo el software de selección extrae realmente el texto de un PDF y compara requisitos, con ediciones de antes y después comprobables.",
     filterAriaLabel: "Filtrar guías por tema",
     allCategories: "Todas las guías",
     categories: {

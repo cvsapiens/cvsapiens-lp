@@ -208,7 +208,7 @@ export const registeredNurseArticle: BlogArticleRecord = {
           blocks: [
             {
               type: "paragraph",
-              text: "Keep one base nursing resume holding your complete clinical history, active licenses, EHR platforms and preceptorship experience. When applying to an Emergency Department opening versus an Outpatient Clinic role, create a tailored copy that moves your triage and rapid-assessment bullets to the top—without ever adding certifications or unit specialties you have not held.",
+              text: "Keep one base nursing resume holding your complete clinical history, active licenses, EHR platforms and preceptorship experience. When applying to an Emergency Department opening versus an Outpatient Clinic role, create a tailored copy that moves your triage and rapid-assessment bullets to the top.",
             },
             {
               type: "paragraph",
@@ -429,7 +429,7 @@ export const registeredNurseArticle: BlogArticleRecord = {
           blocks: [
             {
               type: "paragraph",
-              text: "Mantenha um currículo base com todo o seu histórico clínico, cursos ativos e sistemas de prontuário. Para cada vaga hospitalar, gere uma cópia adaptada priorizando os tópicos mais próximos daquele setor — por exemplo, classificação de risco e ACLS para Pronto-Socorro, ou acompanhamento crônico e imunização para Ambulatório — sem nunca incluir cursos ou setores em que você não atuou.",
+              text: "Mantenha um currículo base com todo o seu histórico clínico, cursos ativos e sistemas de prontuário. Para cada vaga hospitalar, gere uma cópia adaptada priorizando os tópicos mais próximos daquele setor — por exemplo, classificação de risco e ACLS para Pronto-Socorro, ou acompanhamento crônico e imunização para Ambulatório.",
             },
             {
               type: "paragraph",
@@ -650,7 +650,7 @@ export const registeredNurseArticle: BlogArticleRecord = {
           blocks: [
             {
               type: "paragraph",
-              text: "Conserva un currículum base con todo tu recorrido asistencial, certificaciones vigentes y plataformas de historia clínica. Al preparar cada candidatura, crea una copia adaptada que suba al primer lugar los logros más cercanos a ese servicio —triaje y soporte vital avanzado para Urgencias, o seguimiento crónico para Consulta Externa— sin añadir nunca certificaciones ni servicios que no hayas desempeñado.",
+              text: "Conserva un currículum base con todo tu recorrido asistencial, certificaciones vigentes y plataformas de historia clínica. Al preparar cada candidatura, crea una copia adaptada que suba al primer lugar los logros más cercanos a ese servicio —triaje y soporte vital avanzado para Urgencias, o seguimiento crónico para Consulta Externa.",
             },
             {
               type: "paragraph",

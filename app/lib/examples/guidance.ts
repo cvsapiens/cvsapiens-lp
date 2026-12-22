@@ -206,8 +206,8 @@ export const PROFESSION_GUIDANCE: Record<
       ],
     },
     whatToVerify: {
-      en: "Match the posting’s terminology for AP/AR, general ledger, tax filings, and ERP platforms without inventing tools you have not used.",
-      "pt-BR": "Alinhe termos de contas a pagar/receber, razão, SPED e sistemas ERP com a descrição da vaga sem adicionar ferramentas desconhecidas.",
+      en: "Match the posting’s terminology for AP/AR, general ledger, tax filings, and the ERP platforms you work with.",
+      "pt-BR": "Alinhe termos de contas a pagar/receber, razão, SPED e os sistemas ERP com que você trabalha à descrição da vaga.",
       es: "Ajusta tu vocabulario de cuentas por pagar y cobrar, impuestos, balances y ERP al lenguaje exacto de la oferta.",
     },
   },
