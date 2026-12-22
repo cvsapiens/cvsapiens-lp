@@ -1,5 +1,11 @@
 import type { BlogArticleRecord } from "../types";
 
+const illustration = {
+  src: "/blog/resume-reading-order.jpg",
+  width: 1280,
+  height: 720,
+};
+
 export const atsCanvaArticle: BlogArticleRecord = {
   id: "ats-pdf-parseability-canva",
   category: "ats-parsing",
@@ -89,6 +95,13 @@ export const atsCanvaArticle: BlogArticleRecord = {
             {
               type: "paragraph",
               text: "Canva is built for posters, slides and social graphics, not structured documents. Every heading, date, bullet and icon sits inside an independent canvas frame placed by visual coordinates. When exported to PDF, the underlying text stream often reflects the order in which frames were drawn or edited rather than how a person reads the page.",
+            },
+            {
+              type: "illustration",
+              ...illustration,
+              alt: "An arrow jumps between two resume columns. A second arrow follows one column straight down.",
+              caption:
+                "Paste your PDF into a plain text editor. Check that each job title still sits next to the right employer and dates.",
             },
             {
               type: "list",
@@ -333,6 +346,13 @@ export const atsCanvaArticle: BlogArticleRecord = {
               text: "O Canva foi projetado para peças gráficas e apresentações, não para documentos estruturados. Cada título, data, barra de nível e ícone fica em uma caixa posicionada por coordenadas na tela. Na exportação para PDF, o fluxo interno de texto frequentemente segue a ordem em que você criou ou moveu cada caixa, não a ordem visual de leitura.",
             },
             {
+              type: "illustration",
+              ...illustration,
+              alt: "Uma seta salta entre duas colunas do currículo. Na versão de uma coluna, a seta segue direto para baixo.",
+              caption:
+                "Cole o texto do PDF em um editor de texto simples. Confira se cada cargo continua junto da empresa e das datas correspondentes.",
+            },
+            {
               type: "list",
               items: [
                 {
@@ -573,6 +593,13 @@ export const atsCanvaArticle: BlogArticleRecord = {
             {
               type: "paragraph",
               text: "Canva está pensado para carteles, presentaciones y piezas visuales, no para documentos estructurados. Cada título, fecha, bloque de habilidades o icono vive dentro de un cuadro independiente colocado por coordenadas. Al exportar a PDF, el flujo de texto interno suele seguir el orden en que creaste o moviste los cuadros, no el orden en que una persona lee la página.",
+            },
+            {
+              type: "illustration",
+              ...illustration,
+              alt: "Una flecha salta entre las dos columnas del currículum. En la versión de una columna, la flecha baja en línea recta.",
+              caption:
+                "Pega el contenido del PDF en un editor de texto sin formato. Comprueba que cada puesto siga junto a la empresa y las fechas correspondientes.",
             },
             {
               type: "list",

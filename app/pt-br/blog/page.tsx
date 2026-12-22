@@ -3,7 +3,7 @@ import { BlogHub } from "../../components/blog/blog-hub";
 import { SubpageShell } from "../../components/subpage-shell";
 import {
   BLOG_UI_COPY,
-  getBlogArticles,
+  getBlogArticlePreviews,
   getBlogHubAlternatePaths,
 } from "../../lib/blog";
 import { buildBlogHubMetadata } from "../../lib/blog/page-helpers";
@@ -15,7 +15,7 @@ const LOCALE: Locale = "pt-BR";
 export const metadata: Metadata = buildBlogHubMetadata(LOCALE);
 
 export default function PortugueseBlogHubPage() {
-  const articles = getBlogArticles(LOCALE);
+  const articles = getBlogArticlePreviews(LOCALE);
   const copy = BLOG_UI_COPY[LOCALE];
   const alternatePaths = getBlogHubAlternatePaths();
 

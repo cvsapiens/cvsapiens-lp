@@ -62,6 +62,12 @@ export function buildBlogArticleMetadata(
   const alternatePaths = getBlogArticleAlternatePaths(article.id);
   const canonicalUrl = absoluteUrl(blogPath(locale, article.slug));
   const fullTitle = `${article.title} | CV Sapiens`;
+  const image = {
+    url: absoluteUrl(article.illustration?.src ?? "/opengraph-image"),
+    width: article.illustration?.width ?? 1200,
+    height: article.illustration?.height ?? 630,
+    alt: article.illustration?.alt ?? article.title,
+  };
 
   return {
     title: fullTitle,
@@ -79,20 +85,13 @@ export function buildBlogArticleMetadata(
       modifiedTime: article.updatedAt,
       authors: ["CV Sapiens"],
       tags: [...article.keywords],
-      images: [
-        {
-          url: absoluteUrl("/opengraph-image"),
-          width: 1200,
-          height: 630,
-          alt: article.title,
-        },
-      ],
+      images: [image],
     },
     twitter: {
       card: "summary_large_image",
       title: article.title,
       description: article.description,
-      images: [absoluteUrl("/opengraph-image")],
+      images: [image],
     },
   };
 }

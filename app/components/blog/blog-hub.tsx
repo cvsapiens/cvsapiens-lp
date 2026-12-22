@@ -1,5 +1,6 @@
 "use client";
 
+import Image from "next/image";
 import Link from "next/link";
 import { useState } from "react";
 import {
@@ -8,7 +9,7 @@ import {
   formatBlogDate,
   getExampleMeta,
   getTemplateMeta,
-  type BlogArticle,
+  type BlogArticlePreview,
   type BlogCategoryId,
 } from "../../lib/blog";
 import {
@@ -53,7 +54,7 @@ function CheckMarkIcon() {
 
 type BlogHubProps = {
   locale: Locale;
-  articles: readonly BlogArticle[];
+  articles: readonly BlogArticlePreview[];
 };
 
 export function BlogHub({ locale, articles }: BlogHubProps) {
@@ -192,6 +193,18 @@ export function BlogHub({ locale, articles }: BlogHubProps) {
                 </div>
               </div>
 
+              {featuredArticle.illustration && (
+                <Image
+                  className={styles.previewImage}
+                  src={featuredArticle.illustration.src}
+                  width={featuredArticle.illustration.width}
+                  height={featuredArticle.illustration.height}
+                  alt=""
+                  sizes="(min-width: 1280px) 445px, (min-width: 960px) 35vw, 86vw"
+                  loading="eager"
+                />
+              )}
+
               <div className={styles.featuredTakeaways}>
                 <p className={styles.takeawaysLabel}>{copy.tocHeading}</p>
                 <ul className={styles.takeawaysList}>
@@ -210,6 +223,16 @@ export function BlogHub({ locale, articles }: BlogHubProps) {
             <div className={styles.articlesGrid}>
               {gridArticles.map((article) => (
                 <article key={article.id} className={styles.articleCard}>
+                  {article.illustration && (
+                    <Image
+                      className={styles.previewImage}
+                      src={article.illustration.src}
+                      width={article.illustration.width}
+                      height={article.illustration.height}
+                      alt=""
+                      sizes="(min-width: 1280px) 538px, (min-width: 768px) 42vw, 86vw"
+                    />
+                  )}
                   <div className={styles.metaRow}>
                     <span className={styles.categoryBadge}>
                       {copy.categories[article.category]}

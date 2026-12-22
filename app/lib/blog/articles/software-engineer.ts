@@ -1,5 +1,11 @@
 import type { BlogArticleRecord } from "../types";
 
+const illustration = {
+  src: "/blog/test-coverage.jpg",
+  width: 1280,
+  height: 720,
+};
+
 export const softwareEngineerArticle: BlogArticleRecord = {
   id: "software-engineer-resume-guide",
   category: "profession-guides",
@@ -132,6 +138,13 @@ export const softwareEngineerArticle: BlogArticleRecord = {
               after:
                 "Expanded automated test coverage from 45% to 80%, cutting production regressions in half, and automated monthly billing exports to save the finance team two full days each month.",
               why: "Shows both engineering discipline (before/after coverage shift) and measurable business impact instead of generic task wording.",
+            },
+            {
+              type: "illustration",
+              ...illustration,
+              alt: "Two bars show automated test coverage rising from 45% to 80%.",
+              caption:
+                "Coverage rose by 35 percentage points in this example. Show why that mattered, too. The team saw half as many regressions in production.",
             },
           ],
         },
@@ -349,6 +362,13 @@ export const softwareEngineerArticle: BlogArticleRecord = {
                 "Ampliei a cobertura de testes automatizados de 45% para 80%, reduzindo regressões em produção pela metade, e automatizei exportações mensais de faturamento economizando dois dias inteiros por mês do time financeiro.",
               why: "Conecta qualidade de engenharia (evolução da cobertura) a impacto operacional mensurável.",
             },
+            {
+              type: "illustration",
+              ...illustration,
+              alt: "Duas barras mostram a cobertura de testes automatizados passando de 45% para 80%.",
+              caption:
+                "O ganho foi de 35 pontos percentuais. Neste exemplo, o efeito para a equipe fica claro quando você acrescenta que as regressões em produção caíram pela metade.",
+            },
           ],
         },
         {
@@ -564,6 +584,13 @@ export const softwareEngineerArticle: BlogArticleRecord = {
               after:
                 "Amplié la cobertura de pruebas automatizadas del 45% al 80%, reduciendo a la mitad las regresiones en producción, y automaticé las exportaciones mensuales de facturación ahorrando dos jornadas al mes al equipo financiero.",
               why: "Muestra rigor técnico (salto de cobertura) unido a un ahorro operativo concreto.",
+            },
+            {
+              type: "illustration",
+              ...illustration,
+              alt: "Dos barras muestran el aumento de la cobertura de pruebas automatizadas del 45 % al 80 %.",
+              caption:
+                "El aumento fue de 35 puntos porcentuales. En este ejemplo, el impacto para el equipo queda claro al añadir que las regresiones en producción se redujeron a la mitad.",
             },
           ],
         },

@@ -45,6 +45,15 @@ export type ParagraphBlock = {
   text: string;
 };
 
+export type IllustrationBlock = {
+  type: "illustration";
+  src: string;
+  width: number;
+  height: number;
+  alt: string;
+  caption: string;
+};
+
 export type ListBlock = {
   type: "list";
   ordered?: boolean;
@@ -107,6 +116,7 @@ export type ResumeWalkthroughBlock = {
 
 export type ArticleBlock =
   | ParagraphBlock
+  | IllustrationBlock
   | ListBlock
   | CalloutBlock
   | BeforeAfterBlock
@@ -151,6 +161,7 @@ export type BlogArticleRecord = {
 
 export type BlogArticle = LocalizedArticleContent & {
   id: BlogArticleId;
+  illustration?: IllustrationBlock;
   locale: Locale;
   category: BlogCategoryId;
   publishedAt: string;
@@ -160,3 +171,18 @@ export type BlogArticle = LocalizedArticleContent & {
   relatedArticleIds: readonly [BlogArticleId, BlogArticleId];
   primaryExampleId?: RelatedExampleId;
 };
+
+export type BlogArticlePreview = Pick<
+  BlogArticle,
+  | "id"
+  | "category"
+  | "slug"
+  | "title"
+  | "excerpt"
+  | "updatedAt"
+  | "readingTimeMinutes"
+  | "keyTakeaways"
+  | "relatedExampleIds"
+  | "relatedTemplateIds"
+  | "illustration"
+>;

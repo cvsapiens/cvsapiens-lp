@@ -1,5 +1,11 @@
 import type { BlogArticleRecord } from "../types";
 
+const illustration = {
+  src: "/blog/nursing-credentials.jpg",
+  width: 1280,
+  height: 720,
+};
+
 export const registeredNurseArticle: BlogArticleRecord = {
   id: "registered-nurse-resume-guide",
   category: "profession-guides",
@@ -44,6 +50,13 @@ export const registeredNurseArticle: BlogArticleRecord = {
             {
               type: "paragraph",
               text: "Because hospital recruiters often review dozens of applicants per unit opening, a clean single-column layout such as Classic, Banner, Executive or Timeline (kept at 10–12 pt so date ranges stay on one line) makes credentials and unit history scannable immediately while minimizing parsing glitches.",
+            },
+            {
+              type: "illustration",
+              ...illustration,
+              alt: "An arrow points from a nursing license to a highlighted line just below the applicant’s name.",
+              caption:
+                "Put your license where a recruiter can find it quickly. For example, “Registered Nurse (RN) · Oregon · Active” can go just below your name.",
             },
           ],
         },
@@ -259,6 +272,13 @@ export const registeredNurseArticle: BlogArticleRecord = {
               type: "paragraph",
               text: "Por isso, modelos de coluna única como Classic, Banner, Executive ou Timeline (mantido entre 10 pt e 12 pt para que datas fiquem em uma única linha) evitam falhas no preenchimento automático do perfil e destacam seus registros logo no topo.",
             },
+            {
+              type: "illustration",
+              ...illustration,
+              alt: "Uma seta liga a carteira profissional de enfermagem a uma linha destacada logo abaixo do nome no currículo.",
+              caption:
+                "Facilite a conferência do registro. Se você tem registro ativo em São Paulo, por exemplo, escreva “Enfermeira · COREN-SP ativo” logo abaixo do nome.",
+            },
           ],
         },
         {
@@ -472,6 +492,13 @@ export const registeredNurseArticle: BlogArticleRecord = {
             {
               type: "paragraph",
               text: "Por eso, plantillas de una sola columna como Classic, Banner, Executive o Timeline (en tamaño 10–12 pt para mantener las fechas en una sola línea) facilitan tanto la lectura automática como la revisión rápida de supervisión de enfermería.",
+            },
+            {
+              type: "illustration",
+              ...illustration,
+              alt: "Una flecha conecta la credencial de enfermería con una línea destacada justo debajo del nombre.",
+              caption:
+                "Para que el equipo de selección encuentre tus datos enseguida, indica debajo de tu nombre el organismo de registro y el estado de tu colegiación.",
             },
           ],
         },

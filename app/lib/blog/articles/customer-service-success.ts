@@ -1,5 +1,11 @@
 import type { BlogArticleRecord } from "../types";
 
+const illustration = {
+  src: "/blog/support-and-onboarding.jpg",
+  width: 1280,
+  height: 720,
+};
+
 export const customerServiceSuccessArticle: BlogArticleRecord = {
   id: "customer-service-customer-success-resume-guide",
   category: "profession-guides",
@@ -44,6 +50,13 @@ export const customerServiceSuccessArticle: BlogArticleRecord = {
             {
               type: "paragraph",
               text: "Customer service and customer success overlap heavily in day-to-day empathy, product knowledge and problem solving, yet hiring teams filter them on very different outcomes. Using the right vocabulary for the specific posting helps both ATS search and hiring managers see your fit immediately.",
+            },
+            {
+              type: "illustration",
+              ...illustration,
+              alt: "A headset user points to an onboarding checklist beside a resolved chat.",
+              caption:
+                "For support roles, count the issues you resolved on first contact. For customer success, count the new accounts you guided through setup.",
             },
             {
               type: "table",
@@ -262,6 +275,13 @@ export const customerServiceSuccessArticle: BlogArticleRecord = {
               text: "Atendimento ao cliente e customer success compartilham escuta ativa, domínio do produto e resolução de problemas, mas as empresas avaliam cada área por indicadores diferentes. Ajustar o vocabulário para o cargo exato da vaga facilita tanto a busca no ATS quanto a leitura do gestor.",
             },
             {
+              type: "illustration",
+              ...illustration,
+              alt: "Uma atendente de headset aponta para uma lista de etapas do onboarding ao lado de uma conversa resolvida.",
+              caption:
+                "Para vagas de suporte, mostre quantos chamados você resolveu no primeiro contato. Para Customer Success, indique quantas contas novas você acompanhou na implantação.",
+            },
+            {
               type: "table",
               caption: "Diferenças práticas entre atendimento ao cliente e customer success no currículo",
               headers: [
@@ -476,6 +496,13 @@ export const customerServiceSuccessArticle: BlogArticleRecord = {
             {
               type: "paragraph",
               text: "Atención al cliente y customer success comparten empatía, conocimiento de producto y resolución de problemas, pero los equipos de selección evalúan cada puesto con métricas diferentes. Ajustar tu vocabulario al perfil exacto de la oferta mejora tanto la búsqueda en ATS como la lectura humana.",
+            },
+            {
+              type: "illustration",
+              ...illustration,
+              alt: "Una agente con auriculares señala una lista de pasos de incorporación junto a una consulta resuelta.",
+              caption:
+                "Para puestos de soporte, indica cuántas consultas resolviste en el primer contacto. Para Customer Success, indica a cuántas cuentas nuevas guiaste durante la puesta en marcha.",
             },
             {
               type: "table",

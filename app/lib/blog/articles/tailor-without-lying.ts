@@ -1,5 +1,11 @@
 import type { BlogArticleRecord } from "../types";
 
+const illustration = {
+  src: "/blog/job-requirements-match.jpg",
+  width: 1280,
+  height: 720,
+};
+
 export const tailorWithoutLyingArticle: BlogArticleRecord = {
   id: "tailor-resume-to-job-description",
   category: "tailoring",
@@ -45,6 +51,13 @@ export const tailorWithoutLyingArticle: BlogArticleRecord = {
             {
               type: "paragraph",
               text: "Sending the exact same resume to twenty postings creates a quiet vocabulary gap. You may have guided new clients through setup, renewals and quarterly check-ins, while the posting searches for “customer onboarding”, “gross retention” and “HubSpot”. Even when you have done the work, using completely different phrasing makes your experience harder to spot in keyword searches and quick recruiter scans.",
+            },
+            {
+              type: "illustration",
+              ...illustration,
+              alt: "A highlighted job requirement connects to a matching bullet on a resume.",
+              caption:
+                "If the posting asks for customer onboarding, point to a specific example. How many new clients did you guide through setup last quarter?",
             },
             {
               type: "paragraph",
@@ -268,6 +281,13 @@ export const tailorWithoutLyingArticle: BlogArticleRecord = {
               text: "Mandar exatamente o mesmo arquivo para vinte vagas gera uma distância de vocabulário fácil de ignorar. Você pode ter conduzido a implantação de novos clientes e acompanhado renovações trimestrais, enquanto a descrição da vaga procura por “onboarding de clientes”, “retenção” e “HubSpot”. Quando os termos não conversam, sua experiência real fica menos visível na triagem e nas buscas internas.",
             },
             {
+              type: "illustration",
+              ...illustration,
+              alt: "Uma linha liga um requisito da vaga ao trecho do currículo que mostra a experiência correspondente.",
+              caption:
+                "Se a vaga pede onboarding de clientes, dê um exemplo concreto. Quantos clientes você orientou na configuração inicial no último trimestre?",
+            },
+            {
               type: "paragraph",
               text: "No outro extremo, colar seu currículo em um prompt genérico de IA pedindo para “adaptar à vaga” cria um risco maior: invenções. Modelos sem travas frequentemente acrescentam porcentagens que você nunca mediu, colocam ferramentas que você nunca operou ou mudam seu cargo oficial. Essas afirmações inventadas acabam cobradas logo na primeira conversa com o recrutador ou na entrevista técnica.",
             },
@@ -487,6 +507,13 @@ export const tailorWithoutLyingArticle: BlogArticleRecord = {
             {
               type: "paragraph",
               text: "Enviar el mismo archivo a veinte ofertas genera una brecha de vocabulario fácil de pasar por alto. Puede que hayas guiado la puesta en marcha de nuevos clientes y gestionado renovaciones trimestrales, mientras la oferta busca “onboarding de clientes”, “retención” y “HubSpot”. Si tus palabras no coinciden con las del equipo de selección, tu experiencia real cuesta más de detectar.",
+            },
+            {
+              type: "illustration",
+              ...illustration,
+              alt: "Una línea une un requisito de la oferta con la experiencia correspondiente en el currículum.",
+              caption:
+                "Si la oferta pide experiencia en onboarding de clientes, da un ejemplo concreto. ¿A cuántos clientes guiaste durante la configuración inicial el trimestre pasado?",
             },
             {
               type: "paragraph",

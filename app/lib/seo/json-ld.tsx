@@ -102,6 +102,7 @@ export function articleSchema(params: {
   dateModified: string;
   keywords?: readonly string[];
   section?: string;
+  image?: string;
 }) {
   return {
     "@context": "https://schema.org",
@@ -125,7 +126,7 @@ export function articleSchema(params: {
         url: absoluteUrl("/brand/icon-512.png"),
       },
     },
-    image: absoluteUrl("/opengraph-image"),
+    image: absoluteUrl(params.image ?? "/opengraph-image"),
     ...(params.keywords?.length ? { keywords: params.keywords.join(", ") } : {}),
     ...(params.section ? { articleSection: params.section } : {}),
   };

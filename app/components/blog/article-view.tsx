@@ -1,3 +1,4 @@
+import Image from "next/image";
 import Link from "next/link";
 import {
   BLOG_UI_COPY,
@@ -86,6 +87,20 @@ function renderBlock(
   copy: BlogUiCopy,
 ) {
   switch (block.type) {
+    case "illustration":
+      return (
+        <figure key={index} className={styles.illustration}>
+          <Image
+            src={block.src}
+            alt={block.alt}
+            width={block.width}
+            height={block.height}
+            sizes="(min-width: 1160px) 715px, (min-width: 1024px) calc(100vw - 440px), 92vw"
+          />
+          <figcaption>{block.caption}</figcaption>
+        </figure>
+      );
+
     case "paragraph":
       return (
         <p key={index} className={styles.paragraph}>
@@ -324,6 +339,7 @@ export function ArticleView({ article }: ArticleViewProps) {
       dateModified: article.updatedAt,
       keywords: article.keywords,
       section: categoryLabel,
+      image: article.illustration?.src,
     }),
     breadcrumbSchema([
       { name: copy.homeBreadcrumb, path: homePath(locale) },

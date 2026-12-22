@@ -15,6 +15,7 @@ import { tailorWithoutLyingArticle } from "./articles/tailor-without-lying";
 import type {
   BlogArticle,
   BlogArticleId,
+  BlogArticlePreview,
   BlogArticleRecord,
   BlogCategoryId,
 } from "./types";
@@ -42,6 +43,9 @@ function resolveArticle(
   const localized = record.locales[locale];
   return {
     id: record.id,
+    illustration: localized.sections
+      .flatMap((section) => section.blocks)
+      .find((block) => block.type === "illustration"),
     locale,
     category: record.category,
     publishedAt: record.publishedAt,
@@ -54,8 +58,24 @@ function resolveArticle(
   };
 }
 
-export function getBlogArticles(locale: Locale): BlogArticle[] {
-  return BLOG_ARTICLE_RECORDS.map((record) => resolveArticle(record, locale));
+// The interactive category filter needs only card content, not entire articles.
+export function getBlogArticlePreviews(locale: Locale): BlogArticlePreview[] {
+  return BLOG_ARTICLE_RECORDS.map((record) => {
+    const article = resolveArticle(record, locale);
+    return {
+      id: article.id,
+      category: article.category,
+      slug: article.slug,
+      title: article.title,
+      excerpt: article.excerpt,
+      updatedAt: article.updatedAt,
+      readingTimeMinutes: article.readingTimeMinutes,
+      keyTakeaways: article.keyTakeaways,
+      relatedExampleIds: article.relatedExampleIds,
+      relatedTemplateIds: article.relatedTemplateIds,
+      illustration: article.illustration,
+    };
+  });
 }
 
 export function getBlogArticleById(

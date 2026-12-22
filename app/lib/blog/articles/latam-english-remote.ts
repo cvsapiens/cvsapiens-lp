@@ -1,5 +1,11 @@
 import type { BlogArticleRecord } from "../types";
 
+const illustration = {
+  src: "/blog/remote-work-hours.jpg",
+  width: 1280,
+  height: 720,
+};
+
 export const latamEnglishRemoteArticle: BlogArticleRecord = {
   id: "latam-brazil-resume-english-international",
   category: "international",
@@ -167,6 +173,13 @@ export const latamEnglishRemoteArticle: BlogArticleRecord = {
                   text: "Use clear labels such as “English — Full professional proficiency (C1)” or “English — Fluent” alongside your native Portuguese or Spanish. Avoid vague ratings like “Advanced/Intermediate” or decorative star bars that ATS parsers ignore.",
                 },
               ],
+            },
+            {
+              type: "illustration",
+              ...illustration,
+              alt: "Two clocks over the Americas highlight four hours of shared working time.",
+              caption:
+                "Next to your city and UTC offset, give the hours you can meet in the team’s time zone. For example, “Available weekdays from noon to 4 pm US Eastern.”",
             },
           ],
         },
@@ -393,6 +406,13 @@ export const latamEnglishRemoteArticle: BlogArticleRecord = {
                 },
               ],
             },
+            {
+              type: "illustration",
+              ...illustration,
+              alt: "Dois relógios sobre o mapa das Américas destacam quatro horas de trabalho em comum.",
+              caption:
+                "Ao lado da cidade e do fuso UTC, informe sua disponibilidade no horário da equipe. Por exemplo, “De segunda a sexta, das 12h às 16h no horário do leste dos EUA”.",
+            },
           ],
         },
         {
@@ -617,6 +637,13 @@ export const latamEnglishRemoteArticle: BlogArticleRecord = {
                   text: "Usa referencias directas como “English — Full professional proficiency (C1)” o “English — Fluent” junto a “Spanish — Native”. Evita barras de progreso o estrellas que los ATS no interpretan.",
                 },
               ],
+            },
+            {
+              type: "illustration",
+              ...illustration,
+              alt: "Dos relojes sobre el mapa de América destacan cuatro horas de trabajo en común.",
+              caption:
+                "Junto a tu ciudad y tu zona horaria UTC, indica tu disponibilidad en el horario del equipo. Por ejemplo, «De lunes a viernes, de 12 a 16 h, hora del este de EE. UU.»",
             },
           ],
         },
