@@ -1,9 +1,8 @@
 "use client";
 
 import { useCallback, useEffect, useRef, useState } from "react";
-import { content } from "../content/en";
-
-const { demo } = content;
+import { getContent } from "../content";
+import type { Locale } from "../lib/i18n/config";
 
 // Single H.264 High@L3.1 720p MP4 (2.6 MB, faststart moov-first, yuv420p 8-bit, AAC 48kHz).
 // Universally decodable on iPhone Safari and Instagram/YouTube WKWebViews.
@@ -18,7 +17,8 @@ const VIDEO = {
  * always triggered by a real tap (reliable on iOS Safari, Low Power Mode, Instagram and YouTube
  * in-app browsers). Once playing, visitors can mute/unmute or pause/resume.
  */
-export function HeroVideo() {
+export function HeroVideo({ locale = "en" }: { locale?: Locale }) {
+  const { demo } = getContent(locale);
   const frameRef = useRef<HTMLDivElement>(null);
   const videoRef = useRef<HTMLVideoElement | null>(null);
   const [started, setStarted] = useState(false);
@@ -198,7 +198,10 @@ function MutedIcon() {
 function PlayIcon() {
   return (
     <svg viewBox="0 0 20 20" width="16" height="16" aria-hidden>
-      <path d="M6 4.2v11.6c0 .6.7 1 1.2.7l9-5.8a.8.8 0 0 0 0-1.4l-9-5.8C6.7 3.2 6 3.6 6 4.2Z" fill="currentColor" />
+      <path
+        d="M6 4.2v11.6c0 .6.7 1 1.2.7l9-5.8a.8.8 0 0 0 0-1.4l-9-5.8C6.7 3.2 6 3.6 6 4.2Z"
+        fill="currentColor"
+      />
     </svg>
   );
 }

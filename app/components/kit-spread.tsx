@@ -1,12 +1,12 @@
 "use client";
 
+import Link from "next/link";
 import { useState } from "react";
-import { content } from "../content/en";
+import { getContent, type Content } from "../content";
+import type { KitItemId } from "../content/types";
+import { jobMatchPath, type Locale } from "../lib/i18n/config";
 import { Thread, type ThreadStop } from "./thread";
 import { Clip, StatusDot, cn } from "./ui";
-
-const { kit } = content;
-type KitId = (typeof kit.items)[number]["id"];
 
 // Enters from Showcase on the left, arcs across the open top space to clip the preview, then exits right into Pricing.
 const THREAD: ThreadStop[] = [
@@ -18,7 +18,15 @@ const THREAD: ThreadStop[] = [
   { x: 1.035, fromBottom: 0 },
 ];
 
-function KitPanel({ active }: { active: KitId }) {
+function KitPanel({
+  active,
+  kit,
+  locale,
+}: {
+  active: KitItemId;
+  kit: Content["kit"];
+  locale: Locale;
+}) {
   if (active === "match") {
     return (
       <div className="kit-panel kit-panel--match">
@@ -38,6 +46,11 @@ function KitPanel({ active }: { active: KitId }) {
           ))}
         </ul>
         <p className="match__footnote">{kit.match.footnote}</p>
+        <div className="kit-panel__cta">
+          <Link className="text-link" href={jobMatchPath(locale)}>
+            {kit.matchCta}
+          </Link>
+        </div>
       </div>
     );
   }
@@ -58,7 +71,7 @@ function KitPanel({ active }: { active: KitId }) {
     return (
       <div className="kit-panel kit-panel--board">
         <p className="doc__kind">{kit.board.title}</p>
-        <ol className="kit-stages" aria-label="Pipeline stages">
+        <ol className="kit-stages" aria-label={kit.board.stagesLabel}>
           {kit.board.stages.map((stage) => (
             <li key={stage} className={cn("kit-stage", stage === kit.board.activeStage && "kit-stage--active")}>
               {stage}
@@ -95,8 +108,9 @@ function KitPanel({ active }: { active: KitId }) {
 }
 
 /** Interactive 4-tab overview of the application kit: one crisp preview at a time instead of a text wall. */
-export function KitSpread() {
-  const [active, setActive] = useState<KitId>("match");
+export function KitSpread({ locale = "en" }: { locale?: Locale }) {
+  const { kit } = getContent(locale);
+  const [active, setActive] = useState<KitItemId>("match");
   const activeItem = kit.items.find((entry) => entry.id === active) ?? kit.items[0];
 
   return (
@@ -141,7 +155,7 @@ export function KitSpread() {
             <p className="kit-stage__mobile-desc">{activeItem.body}</p>
             <div className="kit-stage__card doc">
               <Clip pin="desk" />
-              <KitPanel active={activeItem.id} />
+              <KitPanel active={activeItem.id} kit={kit} locale={locale} />
             </div>
           </div>
         </div>

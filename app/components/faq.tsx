@@ -1,8 +1,7 @@
 import Image from "next/image";
-import { APP_URLS, content } from "../content/en";
+import { APP_URLS, getContent } from "../content";
+import type { Locale } from "../lib/i18n/config";
 import { Thread, type ThreadStop } from "./thread";
-
-const { faq } = content;
 
 // Hanging loose down the gap beside the questions.
 const THREAD: ThreadStop[] = [
@@ -12,7 +11,9 @@ const THREAD: ThreadStop[] = [
   { x: 0.345, fromBottom: 0 },
 ];
 
-export function Faq() {
+export function Faq({ locale = "en" }: { locale?: Locale }) {
+  const { faq } = getContent(locale);
+
   return (
     <section id="faq" className="band band--deep" aria-labelledby="faq-title">
       <div className="container lane faq">
@@ -35,7 +36,14 @@ export function Faq() {
               <summary>
                 <span>{item.question}</span>
                 <svg className="icon faq__chevron" viewBox="0 0 20 20" aria-hidden focusable="false">
-                  <path d="M5 8l5 5 5-5" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" />
+                  <path
+                    d="M5 8l5 5 5-5"
+                    fill="none"
+                    stroke="currentColor"
+                    strokeWidth="2"
+                    strokeLinecap="round"
+                    strokeLinejoin="round"
+                  />
                 </svg>
               </summary>
               <p>{item.answer}</p>

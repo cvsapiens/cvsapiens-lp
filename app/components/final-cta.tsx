@@ -1,14 +1,15 @@
 import Image from "next/image";
-import { APP_URLS, content } from "../content/en";
+import { APP_URLS, getContent } from "../content";
+import type { Locale } from "../lib/i18n/config";
 import { Thread, type ThreadStop } from "./thread";
 import { ButtonLink } from "./ui";
-
-const { finalCta } = content;
 
 // The thread ends here, tied off beside the button.
 const THREAD: ThreadStop[] = [{ x: 0.345, y: 0 }, { pin: "knot" }];
 
-export function FinalCta() {
+export function FinalCta({ locale = "en" }: { locale?: Locale }) {
+  const { finalCta } = getContent(locale);
+
   return (
     <section className="band final" aria-labelledby="final-title" id="final-cta">
       <div className="container lane final__grid">

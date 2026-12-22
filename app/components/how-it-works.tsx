@@ -1,10 +1,8 @@
 import Image from "next/image";
-import { content } from "../content/en";
+import { getContent, type Content } from "../content";
+import type { Locale } from "../lib/i18n/config";
 import { SuggestionDemo } from "./suggestion-demo";
 import { Thread, type ThreadStop } from "./thread";
-
-const { howItWorks, showcase } = content;
-const primaryTemplate = showcase.templates[0];
 
 // Enters from Hero on the right margin, threads the three numbered step pins, and exits left into Showcase.
 const THREAD: ThreadStop[] = [
@@ -17,8 +15,7 @@ const THREAD: ThreadStop[] = [
   { x: -0.035, fromBottom: 0 },
 ];
 
-function PasteMock() {
-  const { paste } = howItWorks;
+function PasteMock({ paste }: { paste: Content["howItWorks"]["paste"] }) {
   return (
     <div className="paste doc">
       <p className="doc__kind">{paste.label}</p>
@@ -31,8 +28,15 @@ function PasteMock() {
 }
 
 /** The tailored copy as a file: a thumbnail of the real template page, its name and formats. */
-function DownloadMock() {
-  const { download } = howItWorks;
+function DownloadMock({
+  download,
+  showcase,
+}: {
+  download: Content["howItWorks"]["download"];
+  showcase: Content["showcase"];
+}) {
+  const primaryTemplate = showcase.templates[0];
+
   return (
     <div className="download doc">
       <p className="doc__kind">{download.label}</p>
@@ -59,9 +63,14 @@ function DownloadMock() {
   );
 }
 
-const VISUALS = [<PasteMock key="paste" />, <SuggestionDemo key="suggest" />, <DownloadMock key="download" />];
+export function HowItWorks({ locale = "en" }: { locale?: Locale }) {
+  const { howItWorks, showcase } = getContent(locale);
+  const visuals = [
+    <PasteMock key="paste" paste={howItWorks.paste} />,
+    <SuggestionDemo key="suggest" locale={locale} />,
+    <DownloadMock key="download" download={howItWorks.download} showcase={showcase} />,
+  ];
 
-export function HowItWorks() {
   return (
     <section id="how-it-works" className="band band--deep" aria-labelledby="how-title">
       <div className="container lane">
@@ -80,7 +89,7 @@ export function HowItWorks() {
               </span>
               <h3 className="h3">{step.title}</h3>
               <p>{step.body}</p>
-              <div className="step__visual">{VISUALS[index]}</div>
+              <div className="step__visual">{visuals[index]}</div>
             </li>
           ))}
         </ol>

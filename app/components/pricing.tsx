@@ -1,9 +1,8 @@
 import Image from "next/image";
-import { APP_URLS, content } from "../content/en";
+import { APP_URLS, getContent } from "../content";
+import type { Locale } from "../lib/i18n/config";
 import { Thread, type ThreadStop } from "./thread";
 import { ButtonLink, CheckIcon, Clip, cn } from "./ui";
-
-const { pricing, trust } = content;
 
 // Down the right margin, across above the plans to the pass, then behind the panel to the next gap.
 const THREAD: ThreadStop[] = [
@@ -14,7 +13,8 @@ const THREAD: ThreadStop[] = [
   { x: 0.345, fromBottom: 0 },
 ];
 
-export function Pricing() {
+export function Pricing({ locale = "en" }: { locale?: Locale }) {
+  const { pricing, trust } = getContent(locale);
   const [free, ...paid] = pricing.plans;
 
   return (
@@ -37,7 +37,7 @@ export function Pricing() {
           />
         </div>
 
-        <ul className="trust-strip" aria-label="Our commitments">
+        <ul className="trust-strip" aria-label={pricing.trustLabel}>
           {trust.map((item) => (
             <li key={item.title} className="trust-strip__item">
               <CheckIcon />
@@ -85,13 +85,13 @@ export function Pricing() {
                   <div className="plan__top">
                     <h3 className="plan__name">
                       {plan.name}
-                      {"badge" in plan && <span className="plan__badge">{plan.badge}</span>}
+                      {plan.badge && <span className="plan__badge">{plan.badge}</span>}
                     </h3>
                     <p className="plan__price">
                       <span className="figure">{plan.price}</span>
                       <span className="plan__cadence">{plan.cadence}</span>
                     </p>
-                    {"perDay" in plan && (
+                    {plan.perDay && (
                       <p className="plan__per-day">
                         {plan.perDay} {pricing.perDay}
                       </p>

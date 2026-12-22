@@ -1,13 +1,13 @@
 "use client";
 
 import { useEffect, useState } from "react";
-import { APP_URLS, content } from "../content/en";
+import { APP_URLS, getContent } from "../content";
+import type { Locale } from "../lib/i18n/config";
 import { ButtonLink } from "./ui";
 
-const { stickyCta } = content;
-
 /** A Create resume bar on phones, shown once the hero's button has scrolled away and hidden at the closing call. */
-export function StickyCta() {
+export function StickyCta({ locale = "en" }: { locale?: Locale }) {
+  const { stickyCta } = getContent(locale);
   const [heroGone, setHeroGone] = useState(false);
   const [finalShown, setFinalShown] = useState(false);
 

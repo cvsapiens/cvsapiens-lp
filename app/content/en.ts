@@ -4,6 +4,10 @@
 // template checks in utils/pdf/parseability, document strings in utils/document-locale.ts.
 // Keep them in step when the app changes.
 
+import type { Content } from "./types";
+
+export type { Content } from "./types";
+
 export const APP_URLS = {
   builder: "https://app.cvsapiens.com/builder",
   signUp: "https://app.cvsapiens.com/auth/signup",
@@ -12,15 +16,26 @@ export const APP_URLS = {
   privacy: "https://app.cvsapiens.com/privacy",
 } as const;
 
-export const content = {
+export const content: Content = {
   meta: {
     title: "CV Sapiens | Create your resume free and tailor it to every job",
     description:
       "Build your resume free with no account, then paste a job description to tailor it in the job's own words. 22 templates, free PDF download, no card needed.",
+    ogImageAlt:
+      "CV Sapiens — Paste the job. Get your resume tailored to it. 22 ATS-tested templates and free PDF download.",
   },
 
   nav: {
     skip: "Skip to content",
+    mainLabel: "Main",
+    languageLabel: "Language",
+    items: {
+      templates: "Templates",
+      examples: "Examples",
+      jobMatch: "Job match",
+      blog: "Blog",
+      pricing: "Pricing",
+    },
     links: [
       { label: "How it works", href: "#how-it-works" },
       { label: "Templates", href: "#templates" },
@@ -39,6 +54,7 @@ export const content = {
     lead: "Build your resume free with no account, then paste any posting to tailor it in the job's own words.",
     primary: "Create your resume",
     secondary: "See how it works",
+    trustLabel: "Included free",
     trust: ["No account needed", "22 templates", "Free PDF download"],
   },
 
@@ -46,7 +62,11 @@ export const content = {
   example: {
     scene: {
       label: "The application kit being made from the sample posting",
-      steps: ["Tailoring your resume to the job", "Writing the cover letter", "Adding the application to your board"],
+      steps: [
+        "Tailoring your resume to the job",
+        "Writing the cover letter",
+        "Adding the application to your board",
+      ],
       done: "Kit ready: resume, cover letter and a card on your board",
       replay: "Play again",
       applied: "Applied",
@@ -120,8 +140,10 @@ export const content = {
       "All 22 free — no account to start",
     ],
     primary: "Create your resume",
+    browseAll: "Browse all 22 templates",
     sample: "Download sample PDF",
     switcherLabel: "Preview resume templates",
+    showTemplatePrefix: "Show template:",
     templates: [
       {
         id: "slant",
@@ -150,6 +172,7 @@ export const content = {
     title: "Everything else that job needs",
     lead: "On a paid plan, every posting becomes one organised application kit.",
     tabsLabel: "Application kit features",
+    matchCta: "Try the free Job Match checker",
     items: [
       {
         id: "match",
@@ -192,6 +215,7 @@ export const content = {
     },
     board: {
       title: "Application pipeline",
+      stagesLabel: "Pipeline stages",
       stages: ["Saved", "Applied", "Screening", "Final round"],
       activeStage: "Applied",
       company: "Fieldnote",
@@ -224,6 +248,7 @@ export const content = {
   pricing: {
     title: "Create your resume free. Pay when you're applying.",
     lead: "Build and download your PDF free. Unlock application kits when you have jobs to apply to.",
+    trustLabel: "Our commitments",
     perDay: "a day",
     plans: [
       {
@@ -334,6 +359,36 @@ export const content = {
   footer: {
     tagline: "Create your resume free. Tailor it to every job.",
     cast: "The CV Sapiens cast",
+    navLabel: "Footer",
+    columns: {
+      product: {
+        title: "Product",
+        howItWorks: "How it works",
+        pricing: "Pricing",
+        faq: "FAQ",
+        builder: "Resume builder",
+        logIn: "Log in",
+      },
+      templatesAndExamples: {
+        title: "Templates & examples",
+        allTemplates: "All 22 templates",
+        allExamples: "Resume examples",
+        templateClassic: "Classic template",
+        templateModern: "Modern template",
+        templateSlant: "Slant template",
+        templatePoster: "Poster template",
+        exampleProjectManager: "Project Manager resume",
+        exampleDataAnalyst: "Data Analyst resume",
+      },
+      toolsAndBlog: {
+        title: "Free tools & guides",
+        jobMatch: "Free ATS & job match checker",
+        blog: "Job search guides",
+      },
+      languages: {
+        title: "Languages",
+      },
+    },
     links: [
       { label: "How it works", href: "#how-it-works" },
       { label: "Templates", href: "#templates" },
@@ -347,6 +402,4 @@ export const content = {
     ],
     copyright: "© 2026 CV Sapiens",
   },
-} as const;
-
-export type Content = typeof content;
+};

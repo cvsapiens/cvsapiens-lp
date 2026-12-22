@@ -1,12 +1,12 @@
 "use client";
 
 import Image from "next/image";
+import Link from "next/link";
 import { useState } from "react";
-import { APP_URLS, content } from "../content/en";
+import { APP_URLS, getContent } from "../content";
+import { templatesPath, type Locale } from "../lib/i18n/config";
 import { Thread, type ThreadStop } from "./thread";
 import { ButtonLink, CheckIcon, Clip, cn } from "./ui";
-
-const { showcase } = content;
 
 // Down the left margin, across to the clip holding the page, then behind it and back out.
 const THREAD: ThreadStop[] = [
@@ -18,7 +18,8 @@ const THREAD: ThreadStop[] = [
 ];
 
 /** Interactive preview of real rendered pages from the app's templates. */
-export function Showcase() {
+export function Showcase({ locale = "en" }: { locale?: Locale }) {
+  const { showcase } = getContent(locale);
   const [activeIndex, setActiveIndex] = useState(0);
   const front = showcase.templates[activeIndex];
   const behindIndex = activeIndex === 0 ? 1 : 0;
@@ -34,7 +35,7 @@ export function Showcase() {
               type="button"
               className="showcase__sheet showcase__sheet--behind doc"
               onClick={() => setActiveIndex(behindIndex)}
-              aria-label={`Show ${behind.name} template`}
+              aria-label={`${showcase.showTemplatePrefix} ${behind.name}`}
             >
               <Image
                 src={behind.src}
@@ -85,6 +86,9 @@ export function Showcase() {
           </ul>
           <div className="showcase__actions">
             <ButtonLink href={APP_URLS.builder}>{showcase.primary}</ButtonLink>
+            <Link className="button button--secondary" href={templatesPath(locale)}>
+              {showcase.browseAll}
+            </Link>
             <a className="text-link" href={showcase.pdf} download>
               {showcase.sample}
             </a>

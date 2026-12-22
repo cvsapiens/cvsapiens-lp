@@ -1,9 +1,8 @@
-import { APP_URLS, content } from "../content/en";
+import { APP_URLS, getContent } from "../content";
+import type { Locale } from "../lib/i18n/config";
 import { HeroVideo } from "./hero-video";
 import { Thread, type ThreadStop } from "./thread";
 import { ButtonLink, CheckIcon } from "./ui";
-
-const { hero } = content;
 
 // The thread leaves the pin on the demo video, sweeps to the right margin, and enters How It Works.
 const THREAD: ThreadStop[] = [
@@ -12,7 +11,9 @@ const THREAD: ThreadStop[] = [
   { x: 1.035, fromBottom: 0 },
 ];
 
-export function Hero() {
+export function Hero({ locale = "en" }: { locale?: Locale }) {
+  const { hero } = getContent(locale);
+
   return (
     <section className="hero" aria-labelledby="hero-title">
       <div className="container lane hero__grid">
@@ -28,7 +29,7 @@ export function Hero() {
               {hero.secondary}
             </a>
           </div>
-          <ul className="hero__trust" aria-label="Included free">
+          <ul className="hero__trust" aria-label={hero.trustLabel}>
             {hero.trust.map((item) => (
               <li key={item}>
                 <CheckIcon />
@@ -39,7 +40,7 @@ export function Hero() {
         </div>
         <div className="hero__scene">
           <span className="pin hero__pin" data-thread-pin="hero-pin" aria-hidden />
-          <HeroVideo />
+          <HeroVideo locale={locale} />
           {/* eslint-disable-next-line @next/next/no-img-element -- decorative SVG sticker from the earlier landing page */}
           <img
             className="sticker sticker--asterisk"

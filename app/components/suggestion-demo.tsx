@@ -1,15 +1,15 @@
 "use client";
 
 import { useState } from "react";
-import { content } from "../content/en";
+import { getContent } from "../content";
+import type { Locale } from "../lib/i18n/config";
 import { cn } from "./ui";
-
-const { suggestion } = content.howItWorks;
 
 type Decision = "pending" | "kept" | "skipped";
 
 /** One suggested change the visitor can keep or skip; keeping it recounts the job match. */
-export function SuggestionDemo() {
+export function SuggestionDemo({ locale = "en" }: { locale?: Locale }) {
+  const { suggestion } = getContent(locale).howItWorks;
   const [decision, setDecision] = useState<Decision>("pending");
   const found = decision === "kept" ? 4 : 3;
 
