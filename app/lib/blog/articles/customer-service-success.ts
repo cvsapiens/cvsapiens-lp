@@ -1,7 +1,7 @@
 import type { BlogArticleRecord } from "../types";
 
 const illustration = {
-  src: "/blog/support-and-onboarding.jpg",
+  src: "/blog/customer-support-vs-onboarding.jpg",
   width: 1280,
   height: 720,
 };
@@ -54,7 +54,7 @@ export const customerServiceSuccessArticle: BlogArticleRecord = {
             {
               type: "illustration",
               ...illustration,
-              alt: "A headset user points to an onboarding checklist beside a resolved chat.",
+              alt: "A support agent resolves a request while a trainer walks two new clients through setup.",
               caption:
                 "For support roles, count the issues you resolved on first contact. For customer success, count the new accounts you guided through setup.",
             },
@@ -277,7 +277,7 @@ export const customerServiceSuccessArticle: BlogArticleRecord = {
             {
               type: "illustration",
               ...illustration,
-              alt: "Uma atendente de headset aponta para uma lista de etapas do onboarding ao lado de uma conversa resolvida.",
+              alt: "Um atendente resolve uma solicitação enquanto uma instrutora orienta dois novos clientes na configuração inicial.",
               caption:
                 "Para vagas de suporte, mostre quantos chamados você resolveu no primeiro contato. Para Customer Success, indique quantas contas novas você acompanhou na implantação.",
             },
@@ -500,7 +500,7 @@ export const customerServiceSuccessArticle: BlogArticleRecord = {
             {
               type: "illustration",
               ...illustration,
-              alt: "Una agente con auriculares señala una lista de pasos de incorporación junto a una consulta resuelta.",
+              alt: "Un agente de soporte resuelve una consulta mientras una instructora guía a dos clientes en la configuración inicial.",
               caption:
                 "Para puestos de soporte, indica cuántas consultas resolviste en el primer contacto. Para Customer Success, indica a cuántas cuentas nuevas guiaste durante la puesta en marcha.",
             },

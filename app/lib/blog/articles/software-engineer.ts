@@ -1,7 +1,7 @@
 import type { BlogArticleRecord } from "../types";
 
 const illustration = {
-  src: "/blog/test-coverage.jpg",
+  src: "/blog/automated-test-coverage.jpg",
   width: 1280,
   height: 720,
 };
@@ -142,7 +142,7 @@ export const softwareEngineerArticle: BlogArticleRecord = {
             {
               type: "illustration",
               ...illustration,
-              alt: "Two bars show automated test coverage rising from 45% to 80%.",
+              alt: "Two pixel art shields show test coverage growing from 45% to 80% as the larger shield blocks bugs.",
               caption:
                 "Coverage rose by 35 percentage points in this example. Show why that mattered, too. The team saw half as many regressions in production.",
             },
@@ -365,7 +365,7 @@ export const softwareEngineerArticle: BlogArticleRecord = {
             {
               type: "illustration",
               ...illustration,
-              alt: "Duas barras mostram a cobertura de testes automatizados passando de 45% para 80%.",
+              alt: "Dois escudos em pixel art mostram a cobertura de testes passando de 45% para 80%. O escudo maior bloqueia os bugs.",
               caption:
                 "O ganho foi de 35 pontos percentuais. Neste exemplo, o efeito para a equipe fica claro quando você acrescenta que as regressões em produção caíram pela metade.",
             },
@@ -588,7 +588,7 @@ export const softwareEngineerArticle: BlogArticleRecord = {
             {
               type: "illustration",
               ...illustration,
-              alt: "Dos barras muestran el aumento de la cobertura de pruebas automatizadas del 45 % al 80 %.",
+              alt: "Dos escudos pixelados muestran cómo la cobertura de pruebas pasa del 45 % al 80 %. El escudo mayor bloquea los errores.",
               caption:
                 "El aumento fue de 35 puntos porcentuales. En este ejemplo, el impacto para el equipo queda claro al añadir que las regresiones en producción se redujeron a la mitad.",
             },

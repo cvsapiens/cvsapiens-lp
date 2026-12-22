@@ -1,7 +1,7 @@
 import type { BlogArticleRecord } from "../types";
 
 const illustration = {
-  src: "/blog/job-requirements-match.jpg",
+  src: "/blog/tailored-resume-jacket.jpg",
   width: 1280,
   height: 720,
 };
@@ -55,7 +55,7 @@ export const tailorToJobDescriptionArticle: BlogArticleRecord = {
             {
               type: "illustration",
               ...illustration,
-              alt: "A highlighted job requirement connects to a matching bullet on a resume.",
+              alt: "A résumé folded into a suit jacket lies beside a measuring tape and tailor’s scissors.",
               caption:
                 "If the posting asks for customer onboarding, point to a specific example. How many new clients did you guide through setup last quarter?",
             },
@@ -283,7 +283,7 @@ export const tailorToJobDescriptionArticle: BlogArticleRecord = {
             {
               type: "illustration",
               ...illustration,
-              alt: "Uma linha liga um requisito da vaga ao trecho do currículo que mostra a experiência correspondente.",
+              alt: "Um currículo dobrado em forma de paletó ao lado de uma fita métrica e uma tesoura de alfaiate.",
               caption:
                 "Se a vaga pede onboarding de clientes, dê um exemplo concreto. Quantos clientes você orientou na configuração inicial no último trimestre?",
             },
@@ -511,7 +511,7 @@ export const tailorToJobDescriptionArticle: BlogArticleRecord = {
             {
               type: "illustration",
               ...illustration,
-              alt: "Una línea une un requisito de la oferta con la experiencia correspondiente en el currículum.",
+              alt: "Un currículum doblado en forma de chaqueta junto a una cinta métrica y unas tijeras de sastre.",
               caption:
                 "Si la oferta pide experiencia en onboarding de clientes, da un ejemplo concreto. ¿A cuántos clientes guiaste durante la configuración inicial el trimestre pasado?",
             },

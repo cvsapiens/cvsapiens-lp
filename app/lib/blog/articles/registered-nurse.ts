@@ -1,7 +1,7 @@
 import type { BlogArticleRecord } from "../types";
 
 const illustration = {
-  src: "/blog/nursing-credentials.jpg",
+  src: "/blog/nursing-license-placement.jpg",
   width: 1280,
   height: 720,
 };
@@ -54,7 +54,7 @@ export const registeredNurseArticle: BlogArticleRecord = {
             {
               type: "illustration",
               ...illustration,
-              alt: "An arrow points from a nursing license to a highlighted line just below the applicant’s name.",
+              alt: "A nursing registration card is clipped just below the name on a résumé beside a stethoscope.",
               caption:
                 "Put your license where a recruiter can find it quickly. For example, “Registered Nurse (RN) · Oregon · Active” can go just below your name.",
             },
@@ -275,7 +275,7 @@ export const registeredNurseArticle: BlogArticleRecord = {
             {
               type: "illustration",
               ...illustration,
-              alt: "Uma seta liga a carteira profissional de enfermagem a uma linha destacada logo abaixo do nome no currículo.",
+              alt: "Ao lado de um estetoscópio, a carteira do conselho de enfermagem está presa logo abaixo do nome no currículo.",
               caption:
                 "Facilite a conferência do registro. Se você tem registro ativo em São Paulo, por exemplo, escreva “Enfermeira · COREN-SP ativo” logo abaixo do nome.",
             },
@@ -496,7 +496,7 @@ export const registeredNurseArticle: BlogArticleRecord = {
             {
               type: "illustration",
               ...illustration,
-              alt: "Una flecha conecta la credencial de enfermería con una línea destacada justo debajo del nombre.",
+              alt: "Junto a un estetoscopio, la credencial de enfermería está sujeta al currículum justo debajo del nombre.",
               caption:
                 "Para que el equipo de selección encuentre tus datos enseguida, indica debajo de tu nombre el organismo de registro y el estado de tu colegiación.",
             },

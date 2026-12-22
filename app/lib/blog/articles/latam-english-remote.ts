@@ -1,7 +1,7 @@
 import type { BlogArticleRecord } from "../types";
 
 const illustration = {
-  src: "/blog/remote-work-hours.jpg",
+  src: "/blog/rio-new-york-work-hours.jpg",
   width: 1280,
   height: 720,
 };
@@ -177,9 +177,9 @@ export const latamEnglishRemoteArticle: BlogArticleRecord = {
             {
               type: "illustration",
               ...illustration,
-              alt: "Two clocks over the Americas highlight four hours of shared working time.",
+              alt: "A clock marks shared working hours between Rio de Janeiro and New York.",
               caption:
-                "Next to your city and UTC offset, give the hours you can meet in the team’s time zone. For example, “Available weekdays from noon to 4 pm US Eastern.”",
+                "Next to your city and UTC offset, give the hours you can meet in the team’s time zone. For example, “Available weekdays from noon to 3 pm US Eastern.”",
             },
           ],
         },
@@ -409,9 +409,9 @@ export const latamEnglishRemoteArticle: BlogArticleRecord = {
             {
               type: "illustration",
               ...illustration,
-              alt: "Dois relógios sobre o mapa das Américas destacam quatro horas de trabalho em comum.",
+              alt: "Um relógio destaca o horário de trabalho em comum entre o Rio de Janeiro e Nova York.",
               caption:
-                "Ao lado da cidade e do fuso UTC, informe sua disponibilidade no horário da equipe. Por exemplo, “De segunda a sexta, das 12h às 16h no horário do leste dos EUA”.",
+                "Ao lado da cidade e do fuso UTC, informe sua disponibilidade no horário da equipe. Por exemplo, “De segunda a sexta, das 12h às 15h no horário do leste dos EUA”.",
             },
           ],
         },
@@ -641,9 +641,9 @@ export const latamEnglishRemoteArticle: BlogArticleRecord = {
             {
               type: "illustration",
               ...illustration,
-              alt: "Dos relojes sobre el mapa de América destacan cuatro horas de trabajo en común.",
+              alt: "Un reloj destaca las horas de trabajo que comparten Río de Janeiro y Nueva York.",
               caption:
-                "Junto a tu ciudad y tu zona horaria UTC, indica tu disponibilidad en el horario del equipo. Por ejemplo, «De lunes a viernes, de 12 a 16 h, hora del este de EE. UU.»",
+                "Junto a tu ciudad y tu zona horaria UTC, indica tu disponibilidad en el horario del equipo. Por ejemplo, «De lunes a viernes, de 12 a 15 h, hora del este de EE. UU.»",
             },
           ],
         },

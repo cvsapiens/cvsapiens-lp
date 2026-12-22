@@ -1,7 +1,7 @@
 import type { BlogArticleRecord } from "../types";
 
 const illustration = {
-  src: "/blog/resume-reading-order.jpg",
+  src: "/blog/pdf-text-extraction.jpg",
   width: 1280,
   height: 720,
 };
@@ -99,7 +99,7 @@ export const atsCanvaArticle: BlogArticleRecord = {
             {
               type: "illustration",
               ...illustration,
-              alt: "An arrow jumps between two resume columns. A second arrow follows one column straight down.",
+              alt: "A printing press turns a two-column résumé into a single strip of text.",
               caption:
                 "Paste your PDF into a plain text editor. Check that each job title still sits next to the right employer and dates.",
             },
@@ -348,7 +348,7 @@ export const atsCanvaArticle: BlogArticleRecord = {
             {
               type: "illustration",
               ...illustration,
-              alt: "Uma seta salta entre duas colunas do currículo. Na versão de uma coluna, a seta segue direto para baixo.",
+              alt: "Uma prensa transforma um currículo de duas colunas em uma única tira de texto.",
               caption:
                 "Cole o texto do PDF em um editor de texto simples. Confira se cada cargo continua junto da empresa e das datas correspondentes.",
             },
@@ -597,7 +597,7 @@ export const atsCanvaArticle: BlogArticleRecord = {
             {
               type: "illustration",
               ...illustration,
-              alt: "Una flecha salta entre las dos columnas del currículum. En la versión de una columna, la flecha baja en línea recta.",
+              alt: "Una imprenta convierte un currículum de dos columnas en una sola tira de texto.",
               caption:
                 "Pega el contenido del PDF en un editor de texto sin formato. Comprueba que cada puesto siga junto a la empresa y las fechas correspondientes.",
             },
